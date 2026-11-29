@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-11-28T18:55:06.160Z",
+ "updatedAt": "2026-11-29T00:35:45.835Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2200,14 +2200,14 @@
     {
      "teamId": "290",
      "team": "GA Southern",
-     "conf": "6-1",
-     "overall": "7-4"
+     "conf": "7-1",
+     "overall": "8-4"
     },
     {
      "teamId": "256",
      "team": "James Madison",
-     "conf": "5-2",
-     "overall": "8-3"
+     "conf": "6-2",
+     "overall": "9-3"
     },
     {
      "teamId": "2026",
@@ -2218,26 +2218,26 @@
     {
      "teamId": "276",
      "team": "Marshall",
-     "conf": "3-4",
-     "overall": "6-5"
+     "conf": "4-4",
+     "overall": "7-5"
     },
     {
      "teamId": "324",
      "team": "Coastal",
-     "conf": "3-4",
-     "overall": "4-7"
+     "conf": "3-5",
+     "overall": "4-8"
     },
     {
      "teamId": "2247",
      "team": "Georgia St",
-     "conf": "2-5",
-     "overall": "5-6"
+     "conf": "2-6",
+     "overall": "5-7"
     },
     {
      "teamId": "295",
      "team": "Old Dominion",
-     "conf": "2-5",
-     "overall": "3-8"
+     "conf": "2-6",
+     "overall": "3-9"
     }
    ]
   },
@@ -2247,14 +2247,14 @@
     {
      "teamId": "2348",
      "team": "Louisiana Tech",
-     "conf": "7-0",
-     "overall": "9-2"
+     "conf": "7-1",
+     "overall": "9-3"
     },
     {
      "teamId": "309",
      "team": "Louisiana",
-     "conf": "5-2",
-     "overall": "8-3"
+     "conf": "6-2",
+     "overall": "9-3"
     },
     {
      "teamId": "6",
@@ -2265,26 +2265,26 @@
     {
      "teamId": "2032",
      "team": "Arkansas St",
-     "conf": "2-5",
-     "overall": "4-7"
-    },
-    {
-     "teamId": "2653",
-     "team": "Troy",
-     "conf": "2-5",
-     "overall": "4-7"
+     "conf": "3-5",
+     "overall": "5-7"
     },
     {
      "teamId": "2572",
      "team": "Southern Miss",
-     "conf": "2-5",
-     "overall": "3-8"
+     "conf": "3-5",
+     "overall": "4-8"
+    },
+    {
+     "teamId": "2653",
+     "team": "Troy",
+     "conf": "2-6",
+     "overall": "4-8"
     },
     {
      "teamId": "2433",
      "team": "UL Monroe",
-     "conf": "2-5",
-     "overall": "2-9"
+     "conf": "2-6",
+     "overall": "2-10"
     }
    ]
   }

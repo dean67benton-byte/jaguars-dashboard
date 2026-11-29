@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-11-28T18:55:06.160Z",
+ "updatedAt": "2026-11-29T00:35:45.835Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -266,8 +266,8 @@
    "venue": "Convocation Center (LA)",
    "city": "New Orleans, LA",
    "tv": "YouTube",
-   "status": "pre",
-   "statusDetail": "11/28 - 6:00 PM EST"
+   "status": "in",
+   "statusDetail": "10:16 - 2nd"
   },
   {
    "id": "401929621",
@@ -1089,17 +1089,11 @@
      "teamId": "276",
      "team": "Marshall",
      "conf": "0-0",
-     "overall": "3-4"
+     "overall": "4-4"
     },
     {
-     "teamId": "2653",
-     "team": "Troy",
-     "conf": "0-0",
-     "overall": "3-4"
-    },
-    {
-     "teamId": "290",
-     "team": "GA Southern",
+     "teamId": "324",
+     "team": "Coastal",
      "conf": "0-0",
      "overall": "3-5"
     },
@@ -1110,14 +1104,20 @@
      "overall": "3-5"
     },
     {
-     "teamId": "309",
-     "team": "Louisiana",
+     "teamId": "2653",
+     "team": "Troy",
      "conf": "0-0",
-     "overall": "2-4"
+     "overall": "3-5"
     },
     {
-     "teamId": "324",
-     "team": "Coastal",
+     "teamId": "290",
+     "team": "GA Southern",
+     "conf": "0-0",
+     "overall": "3-6"
+    },
+    {
+     "teamId": "309",
+     "team": "Louisiana",
      "conf": "0-0",
      "overall": "2-5"
     },
