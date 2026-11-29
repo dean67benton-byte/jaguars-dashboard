@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-11-29T00:35:45.835Z",
+ "updatedAt": "2026-11-29T08:43:08.819Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2375,13 +2375,6 @@
    "image": "https://cdn.sanity.io/images/iahnmtcr/production/0084b1f4144f6afdbd65aebdf9530f2f57e6d2fa-2000x1333.webp?rect=0,142,2000,1050&w=1200&h=630&fit=crop"
   },
   {
-   "title": "South Alabama bowl eligible after 4th-quarter comeback vs. Southern Miss",
-   "url": "https://www.al.com/sports/2026/11/south-alabama-bowl-eligible-after-4th-quarter-comeback-vs-southern-miss.html",
-   "date": "2026-11-22T02:19:27.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/KDC4A647BNAIPBP53WPXSJENKY.jpg?auth=aa6558a504a63f3206c786beed68fba082d11fc556307619586b18689698689d&smart=true&height=1200"
-  },
-  {
    "title": "Jags Win Seventh Straight Over Southern Miss; Become Bowl Eligible in the Process",
    "url": "https://usajaguars.com/news/2026/11/21/football-jags-win-seventh-straight-over-southern-miss-become-bowl-eligible-in-the-process.aspx",
    "date": "2026-11-22T01:37:00.000Z",
@@ -2499,6 +2492,13 @@
    "source": "Diehard Sports Network",
    "date": "2026-11-08T05:00:00.000Z",
    "image": "https://cdn.sanity.io/images/iahnmtcr/production/c1e329cba2f6907ec8c2bbd8c3905a7be8f808ef-2400x1238.jpg?rect=21,0,2358,1238&w=1200&h=630&fit=crop"
+  },
+  {
+   "title": "South Alabama Rally Falls Short at Cajun Field",
+   "url": "https://usajaguars.com/news/2026/11/7/football-south-alabama-rally-falls-short-at-cajun-field.aspx",
+   "date": "2026-11-08T02:19:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/7/RaginCajuns-088.jpg"
   }
  ],
  "nextOpponent": {
