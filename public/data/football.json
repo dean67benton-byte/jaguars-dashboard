@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-11-30T00:08:55.024Z",
+ "updatedAt": "2026-11-30T08:14:41.131Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2361,13 +2361,6 @@
    "image": "https://cdn.sanity.io/images/iahnmtcr/production/32f2eec89136d0352b55df6a1083d46eb7c79531-2000x988.png?rect=59,0,1882,988&w=1200&h=630&fit=crop"
   },
   {
-   "title": "Former South Alabama football coach re-hired at Central Arkansas",
-   "url": "https://www.al.com/sports/2026/11/former-south-alabama-football-coach-re-hired-at-central-arkansas.html",
-   "date": "2026-11-23T01:02:20.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/KF5A3IPBGZFYJLSRSOW3BOF6WI.jpg?auth=2aa77490008c016d3b4f6fe26ae12ea2468f2ba57cd72c1b002097f00ee52905&smart=true&height=1200"
-  },
-  {
    "title": "Rapid reaction: bowl eligibility edition",
    "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-rapid-reaction-southernmiss-week12-2026",
    "source": "Diehard Sports Network",
@@ -2499,6 +2492,13 @@
    "date": "2026-11-08T02:19:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/7/RaginCajuns-088.jpg"
+  },
+  {
+   "title": "Jags and Cajuns Lined Up for 4 p.m. Saturday Kick in Lafayette",
+   "url": "https://usajaguars.com/news/2026/11/4/football-jags-travel-to-louisiana-for-4-pm-kick.aspx",
+   "date": "2026-11-04T21:45:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/4/ANW_046.jpg"
   }
  ],
  "nextOpponent": {
