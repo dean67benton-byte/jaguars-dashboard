@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-02T08:58:36.637Z",
+ "updatedAt": "2026-12-04T16:58:15.914Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2291,6 +2291,41 @@
  ],
  "news": [
   {
+   "title": "South Alabama football has 10 players honored on All-Sun Belt lists",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-football-has-10-players-honored-on-all-sun-belt-lists.html",
+   "date": "2026-12-03T19:06:36.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/LBU6XH2SSVD3ZHJMLEV7SF5A3Y.jpg?auth=57ea9163293af9af47d7a263df70682269a547e3fdb5f592351acf134aad12e6&smart=true&height=1200"
+  },
+  {
+   "title": "Jaguars Have 10 Earn 2026 All-Sun Belt Honors",
+   "url": "https://usajaguars.com/news/2026/12/3/football-jaguars-have-10-earn-2026-all-sun-belt-honors.aspx",
+   "date": "2026-12-03T16:02:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/3/SD_AppSt_112726_0647.jpg"
+  },
+  {
+   "title": "South Alabama football adds 27 on National Signing Day",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-football-adds-27-on-national-signing-day.html",
+   "date": "2026-12-03T00:31:00.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/CAL3WXIXQBC6XHOJWUOABH3B6M.jpg?auth=429f823716aaca5a49db54873ee0624525c6add158d1b98ae8493117a8de53e6&smart=true&height=1200"
+  },
+  {
+   "title": "Jags Add 27 on National Signing Day",
+   "url": "https://usajaguars.com/news/2026/12/2/football-jags-add-27-on-national-signing-day.aspx",
+   "date": "2026-12-02T23:40:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/2/Signing_Day_Cover.png"
+  },
+  {
+   "title": "Three more star JUCO defenders commit to South Alabama",
+   "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-three-juco-defenders-commit-2026",
+   "source": "Diehard Sports Network",
+   "date": "2026-12-02T14:00:00.000Z",
+   "image": "https://cdn.sanity.io/images/iahnmtcr/production/2983b52511db1bb5864ea1934c2fc9f8648efb8d-1616x1098.png?rect=0,125,1616,848&w=1200&h=630&fit=crop"
+  },
+  {
    "title": "Copiah-Lincoln linebacker Daniel Watkins commits to South Alabama",
    "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-daniel-watkins-commitment-2026",
    "source": "Diehard Sports Network",
@@ -2324,13 +2359,6 @@
    "date": "2026-11-27T23:18:50Z",
    "source": "ESPN",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1127/e3dd6125-a873-4a55-a293-9518e446d35f/e3dd6125-a873-4a55-a293-9518e446d35f.jpg"
-  },
-  {
-   "title": "Scouting report: What you need to know for South Alabama’s game vs. Appalachian State",
-   "url": "https://www.al.com/sports/2026/11/scouting-report-what-you-need-to-know-for-south-alabamas-game-vs-appalachian-state.html",
-   "date": "2026-11-27T11:00:00.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/YYIC47KOXJFEDE5PH7GGV547HQ.jpg?auth=ba182222b044c48cbc66a557e4da53e52cecc3737d0b3bb450002b2acbb146ff&smart=true&height=1200"
   },
   {
    "title": "Jags Host App State on Black Friday for the Regular Season Finale",
@@ -2459,32 +2487,11 @@
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/12/Game_Week_G10-_Web.png"
   },
   {
-   "title": "What Major Applewhite said before South Alabama’s game against Troy",
-   "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-applewhite-presser-troy-week11-2026",
-   "source": "Diehard Sports Network",
-   "date": "2026-11-10T06:00:00.000Z",
-   "image": "https://cdn.sanity.io/images/iahnmtcr/production/a4cb45ffc7359116173be96bbc0b989a92c4d3c6-2932x1630.jpg?rect=0,46,2932,1539&w=1200&h=630&fit=crop"
-  },
-  {
    "title": "Final Road Trip Slated for 3 p.m. Kick at Southern Miss",
    "url": "https://usajaguars.com/news/2026/11/9/football-final-road-trip-slated-for-3-pm-kick-at-southern-miss.aspx",
    "date": "2026-11-09T19:56:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/9/IMG_5595.jpg"
-  },
-  {
-   "title": "South Alabama Rally Falls Short at Cajun Field",
-   "url": "https://usajaguars.com/news/2026/11/7/football-south-alabama-rally-falls-short-at-cajun-field.aspx",
-   "date": "2026-11-08T02:19:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/7/RaginCajuns-088.jpg"
-  },
-  {
-   "title": "Jags and Cajuns Lined Up for 4 p.m. Saturday Kick in Lafayette",
-   "url": "https://usajaguars.com/news/2026/11/4/football-jags-travel-to-louisiana-for-4-pm-kick.aspx",
-   "date": "2026-11-04T21:45:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/4/ANW_046.jpg"
   }
  ],
  "nextOpponent": {

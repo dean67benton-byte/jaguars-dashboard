@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-02T08:58:36.637Z",
+ "updatedAt": "2026-12-04T16:58:15.914Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1051,7 +1051,7 @@
      "teamId": "2032",
      "team": "Arkansas St",
      "conf": "0-0",
-     "overall": "7-2"
+     "overall": "8-2"
     },
     {
      "teamId": "295",
@@ -1060,26 +1060,20 @@
      "overall": "7-2"
     },
     {
-     "teamId": "256",
-     "team": "James Madison",
-     "conf": "0-0",
-     "overall": "6-2"
-    },
-    {
      "teamId": "2026",
      "team": "App State",
      "conf": "0-0",
      "overall": "7-3"
     },
     {
-     "teamId": "2348",
-     "team": "Louisiana Tech",
+     "teamId": "256",
+     "team": "James Madison",
      "conf": "0-0",
-     "overall": "5-3"
+     "overall": "6-3"
     },
     {
-     "teamId": "2572",
-     "team": "Southern Miss",
+     "teamId": "2348",
+     "team": "Louisiana Tech",
      "conf": "0-0",
      "overall": "5-4"
     },
@@ -1090,10 +1084,16 @@
      "overall": "6-5"
     },
     {
+     "teamId": "2572",
+     "team": "Southern Miss",
+     "conf": "0-0",
+     "overall": "5-5"
+    },
+    {
      "teamId": "276",
      "team": "Marshall",
      "conf": "0-0",
-     "overall": "4-4"
+     "overall": "4-5"
     },
     {
      "teamId": "2653",
@@ -1105,12 +1105,6 @@
      "teamId": "324",
      "team": "Coastal",
      "conf": "0-0",
-     "overall": "3-5"
-    },
-    {
-     "teamId": "290",
-     "team": "GA Southern",
-     "conf": "0-0",
      "overall": "3-6"
     },
     {
@@ -1120,21 +1114,41 @@
      "overall": "3-6"
     },
     {
+     "teamId": "290",
+     "team": "GA Southern",
+     "conf": "0-0",
+     "overall": "3-7"
+    },
+    {
      "teamId": "309",
      "team": "Louisiana",
      "conf": "0-0",
-     "overall": "2-5"
+     "overall": "2-6"
     },
     {
      "teamId": "2433",
      "team": "UL Monroe",
      "conf": "0-0",
-     "overall": "2-8"
+     "overall": "2-9"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "South Alabama Hosts UTSA Saturday at the Mitchell Center",
+   "url": "https://usajaguars.com/news/2026/12/4/mens-basketball-south-alabama-hosts-utsa-saturday-at-the-mitchell-center.aspx",
+   "date": "2026-12-04T16:29:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/4/FAMUA_053.jpg"
+  },
+  {
+   "title": "UTSA visits South Alabama following Langsy's 33-point game",
+   "url": "http://www.espn.com/ncb/preview?gameId=401929621",
+   "date": "2026-12-04T09:45:42Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929621.png?templateId=espn.applewatch.awayhome.1"
+  },
   {
    "title": "Langsy Drops 33 to Lift Jags Past South Dakota State",
    "url": "https://usajaguars.com/news/2026/11/28/mens-basketball-langsy-drops-33-to-lift-jags-past-south-dakota-state.aspx",
@@ -1227,13 +1241,6 @@
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401922252.png?templateId=espn.applewatch.awayhome.1"
   },
   {
-   "title": "West Florida Argonauts vs. South Alabama Jaguars: Game Highlights",
-   "url": "https://www.espn.com/video/clip/_/id/50565806/game-highlights",
-   "date": "2026-11-22T22:12:19Z",
-   "source": "ESPN",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1122/05001161-2fcf-49a5-9e2a-07d7f702b923/05001161-2fcf-49a5-9e2a-07d7f702b923.jpg"
-  },
-  {
    "title": "Jags Return to Mitchell Center to Host West Florida Sunday",
    "url": "https://usajaguars.com/news/2026/11/21/mens-basketball-jags-return-to-mitchell-center-to-host-west-florida-sunday.aspx",
    "date": "2026-11-22T05:55:00.000Z",
@@ -1253,13 +1260,6 @@
    "date": "2026-11-19T14:17:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/19/ANW_224__1_.jpg"
-  },
-  {
-   "title": "Jags Set Riley-Era Scoring High in 122–69 Win over Spring Hill",
-   "url": "https://usajaguars.com/news/2026/11/17/mens-basketball-jags-score-most-points-of-riley-era-in-122-69-win-over-spring-hill.aspx",
-   "date": "2026-11-18T05:00:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/17/DSC03005__2_.jpg"
   }
  ],
  "nextOpponent": {
