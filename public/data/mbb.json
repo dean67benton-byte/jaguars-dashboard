@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-04T16:58:15.914Z",
+ "updatedAt": "2026-12-04T23:54:24.815Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -464,6 +464,7 @@
    "conference": true,
    "venue": "Mitchell Center",
    "city": "Mobile, AL",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "1/16 - 4:00 PM EST"
   },
@@ -483,6 +484,7 @@
    "conference": true,
    "venue": "Cajundome",
    "city": "Lafayette, LA",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "1/21 - 8:30 PM EST"
   },
@@ -521,6 +523,7 @@
    "conference": true,
    "venue": "Trojan Arena",
    "city": "Troy, AL",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "1/27 - 7:00 PM EST"
   },
