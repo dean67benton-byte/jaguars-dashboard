@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-05T07:40:55.692Z",
+ "updatedAt": "2026-12-05T17:11:23.912Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1144,18 +1144,18 @@
  ],
  "news": [
   {
+   "title": "Langsy leads South Alabama against UTSA",
+   "url": "http://www.espn.com/ncb/preview?gameId=401929621",
+   "date": "2026-12-05T09:45:05Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929621.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "South Alabama Hosts UTSA Saturday at the Mitchell Center",
    "url": "https://usajaguars.com/news/2026/12/4/mens-basketball-south-alabama-hosts-utsa-saturday-at-the-mitchell-center.aspx",
    "date": "2026-12-04T16:29:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/4/FAMUA_053.jpg"
-  },
-  {
-   "title": "UTSA visits South Alabama following Langsy's 33-point game",
-   "url": "http://www.espn.com/ncb/preview?gameId=401929621",
-   "date": "2026-12-04T09:45:42Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929621.png?templateId=espn.applewatch.awayhome.1"
   },
   {
    "title": "Langsy Drops 33 to Lift Jags Past South Dakota State",
