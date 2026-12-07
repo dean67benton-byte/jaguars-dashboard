@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-05T23:15:27.691Z",
+ "updatedAt": "2026-12-07T08:02:17.681Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1075,7 +1075,7 @@
      "teamId": "2032",
      "team": "Arkansas St",
      "conf": "0-0",
-     "overall": "8-2"
+     "overall": "9-2"
     },
     {
      "teamId": "295",
@@ -1084,16 +1084,22 @@
      "overall": "8-2"
     },
     {
-     "teamId": "256",
-     "team": "James Madison",
-     "conf": "0-0",
-     "overall": "6-3"
-    },
-    {
      "teamId": "2026",
      "team": "App State",
      "conf": "0-0",
      "overall": "7-4"
+    },
+    {
+     "teamId": "256",
+     "team": "James Madison",
+     "conf": "0-0",
+     "overall": "6-4"
+    },
+    {
+     "teamId": "2348",
+     "team": "Louisiana Tech",
+     "conf": "0-0",
+     "overall": "6-4"
     },
     {
      "teamId": "6",
@@ -1102,32 +1108,26 @@
      "overall": "7-5"
     },
     {
-     "teamId": "2348",
-     "team": "Louisiana Tech",
+     "teamId": "276",
+     "team": "Marshall",
      "conf": "0-0",
-     "overall": "5-4"
+     "overall": "5-5"
     },
     {
      "teamId": "2572",
      "team": "Southern Miss",
      "conf": "0-0",
-     "overall": "5-5"
-    },
-    {
-     "teamId": "276",
-     "team": "Marshall",
-     "conf": "0-0",
-     "overall": "4-5"
-    },
-    {
-     "teamId": "2653",
-     "team": "Troy",
-     "conf": "0-0",
-     "overall": "4-5"
+     "overall": "5-6"
     },
     {
      "teamId": "324",
      "team": "Coastal",
+     "conf": "0-0",
+     "overall": "4-6"
+    },
+    {
+     "teamId": "2653",
+     "team": "Troy",
      "conf": "0-0",
      "overall": "4-6"
     },
@@ -1141,12 +1141,26 @@
      "teamId": "309",
      "team": "Louisiana",
      "conf": "0-0",
-     "overall": "2-6"
+     "overall": "3-6"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Jags Take Down UTSA for Fifth Straight Win at Mitchell Center",
+   "url": "https://usajaguars.com/news/2026/12/5/mens-basketball-jaguars-take-down-utsa-for-fifth-straight-win-at-mitchell-center.aspx",
+   "date": "2026-12-06T00:22:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/5/DSC06450__1_.jpg"
+  },
+  {
+   "title": "Jalen Langsy's 29 points spur South Alabama to 75-65 victory over UTSA",
+   "url": "http://www.espn.com/ncb/recap?gameId=401929621",
+   "date": "2026-12-05T23:46:32Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929621.png?templateId=espn.applewatch.awayhome.1"
+  },
   {
    "title": "UTSA Roadrunners vs. South Alabama Jaguars: Game Highlights",
    "url": "https://www.espn.com/video/clip/_/id/50695989/game-highlights",
@@ -1232,13 +1246,6 @@
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/24/DSC07163.jpg"
   },
   {
-   "title": "Florida A&M Rattlers vs. South Alabama Jaguars: Game Highlights",
-   "url": "https://www.espn.com/video/clip/_/id/50588996/game-highlights",
-   "date": "2026-11-25T02:57:39Z",
-   "source": "ESPN",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/85b17555-2e16-42e7-ae3e-e01156d92f7f/85b17555-2e16-42e7-ae3e-e01156d92f7f.jpg"
-  },
-  {
    "title": "Men’s Basketball Hosts Florida A&M, Eyes Fourth Straight Home Win",
    "url": "https://usajaguars.com/news/2026/11/23/mens-basketball-mens-basketball-hosts-florida-am-eyes-fourth-straight-home-win.aspx",
    "date": "2026-11-24T02:30:00.000Z",
@@ -1265,13 +1272,6 @@
    "date": "2026-11-21T03:41:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/20/DSC04567.jpg"
-  },
-  {
-   "title": "Jags Head to Dallas to Face SMU",
-   "url": "https://usajaguars.com/news/2026/11/19/mens-basketball-jags-head-to-dallas-to-face-smu.aspx",
-   "date": "2026-11-19T14:17:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/19/ANW_224__1_.jpg"
   }
  ],
  "nextOpponent": {
