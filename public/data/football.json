@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-07T08:02:17.681Z",
+ "updatedAt": "2026-12-08T20:22:59.877Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2311,6 +2311,20 @@
  ],
  "news": [
   {
+   "title": "2026 CFP, bowl game picks: We predicted the score of every game",
+   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "date": "2026-12-07T19:23:16Z",
+   "source": "ESPN",
+   "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
+  },
+  {
+   "title": "SEC school ‘expected to pursue’ South Alabama head coach to be OC, report says",
+   "url": "https://www.al.com/sports/2026/12/sec-school-expected-to-pursue-south-alabama-head-coach-to-be-oc-report-says.html",
+   "date": "2026-12-07T19:17:20.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/3NBQWBDPSBC27OBUPBOB74YYBQ.jpg?auth=fb14c5447de8288776c72d8faa260654602db15258ca089abb60ba053f87bb3f&smart=true&height=1200"
+  },
+  {
    "title": "South Alabama Accepts Invite to TransPerfect San Juan Bowl in Puerto Rico",
    "url": "https://usajaguars.com/news/2026/12/6/football-south-alabama-accept-invite-to-transperfect-san-juan-bowl-in-puerto-rico.aspx",
    "date": "2026-12-06T23:51:00.000Z",
@@ -2505,20 +2519,6 @@
    "date": "2026-11-15T03:26:22Z",
    "source": "ESPN",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1115/5d2b1b4d-4504-48bc-8174-74101c432b78/5d2b1b4d-4504-48bc-8174-74101c432b78.jpg"
-  },
-  {
-   "title": "Trae’von Dunbar has 153 yards rushing and 2 TDs, South Alabama beats Troy 27-14",
-   "url": "http://www.espn.com/ncf/recap?gameId=401871100",
-   "date": "2026-11-15T03:24:36Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401871100.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "title": "Jags Jungle panel picks: Troy at South Alabama",
-   "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-jags-jungle-picks-troy-week11-2026",
-   "source": "Diehard Sports Network",
-   "date": "2026-11-14T15:30:00.000Z",
-   "image": "https://cdn.sanity.io/images/iahnmtcr/production/2fdf44637d3b6e41a5437a131e7d9b8cd42ec382-1670x941.png?rect=0,33,1670,877&w=1200&h=630&fit=crop"
   }
  ],
  "nextOpponent": {
