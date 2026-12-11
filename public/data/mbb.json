@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-09T20:52:23.873Z",
+ "updatedAt": "2026-12-11T20:48:21.302Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1063,7 +1063,7 @@
      "teamId": "2247",
      "team": "Georgia St",
      "conf": "1-0",
-     "overall": "4-6"
+     "overall": "4-7"
     },
     {
      "teamId": "2433",
@@ -1093,13 +1093,13 @@
      "teamId": "256",
      "team": "James Madison",
      "conf": "0-0",
-     "overall": "6-4"
+     "overall": "7-4"
     },
     {
      "teamId": "2348",
      "team": "Louisiana Tech",
      "conf": "0-0",
-     "overall": "6-4"
+     "overall": "7-4"
     },
     {
      "teamId": "6",
@@ -1114,28 +1114,28 @@
      "overall": "5-5"
     },
     {
-     "teamId": "2572",
-     "team": "Southern Miss",
+     "teamId": "324",
+     "team": "Coastal",
      "conf": "0-0",
      "overall": "5-6"
     },
     {
-     "teamId": "324",
-     "team": "Coastal",
+     "teamId": "290",
+     "team": "GA Southern",
      "conf": "0-0",
-     "overall": "4-6"
+     "overall": "5-7"
+    },
+    {
+     "teamId": "2572",
+     "team": "Southern Miss",
+     "conf": "0-0",
+     "overall": "5-7"
     },
     {
      "teamId": "2653",
      "team": "Troy",
      "conf": "0-0",
      "overall": "4-6"
-    },
-    {
-     "teamId": "290",
-     "team": "GA Southern",
-     "conf": "0-0",
-     "overall": "4-7"
     },
     {
      "teamId": "309",
