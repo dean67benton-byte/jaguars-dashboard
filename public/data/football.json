@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-11T20:48:21.302Z",
+ "updatedAt": "2026-12-13T02:51:03.026Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2353,20 +2353,6 @@
    "image": "https://www.al.com/resizer/v2/UFDC2ORKDRB5RJRLO2CG46YUCU.jpg?auth=203699b27d96b70cf6530c33d012f3e444deef46f81184f057ebc2274283b15d&smart=true&height=1200"
   },
   {
-   "title": "Alabama native, former South Alabama QB leads Wake Forest to upset of Miami in ACC title game",
-   "url": "https://www.al.com/sports/2026/12/alabama-native-former-south-alabama-qb-leads-wake-forest-to-upset-of-miami-in-acc-title-game.html",
-   "date": "2026-12-05T22:00:08.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/WL5EPQ6PXFEPXB2G3LI26TD7TU.jpg?auth=bddc17c5c11d27a59861b3c98cad8e62f1470f37e6e95a01766be3fde8415306&smart=true&height=1200"
-  },
-  {
-   "title": "South Alabama signee scores ‘first of many’ TD at Hancock Whitney Stadium",
-   "url": "https://www.al.com/highschoolsports/central/2026/12/south-alabama-signee-scores-first-of-many-touchdowns-at-hancock-whitney-stadium-in-5a-title-game.html",
-   "date": "2026-12-05T05:00:30.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/JVJWYRRF7NC4BAS3RNFWPYPJCU.jpg?auth=e63e02fbb8746deefe787fbcf5abd4920a93f251bc4065a8f2e55a0178dc9817&smart=true&height=1200"
-  },
-  {
    "title": "Jaguars Have 10 Earn 2026 All-Sun Belt Honors",
    "url": "https://usajaguars.com/news/2026/12/3/football-jaguars-have-10-earn-2026-all-sun-belt-honors.aspx",
    "date": "2026-12-03T16:02:00.000Z",
@@ -2519,6 +2505,20 @@
    "date": "2026-11-15T03:26:22Z",
    "source": "ESPN",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1115/5d2b1b4d-4504-48bc-8174-74101c432b78/5d2b1b4d-4504-48bc-8174-74101c432b78.jpg"
+  },
+  {
+   "title": "Jags Jungle panel picks: Troy at South Alabama",
+   "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-jags-jungle-picks-troy-week11-2026",
+   "source": "Diehard Sports Network",
+   "date": "2026-11-14T15:30:00.000Z",
+   "image": "https://cdn.sanity.io/images/iahnmtcr/production/2fdf44637d3b6e41a5437a131e7d9b8cd42ec382-1670x941.png?rect=0,33,1670,877&w=1200&h=630&fit=crop"
+  },
+  {
+   "title": "Battle for the Belt Returns to Mobile Saturday Night",
+   "url": "https://usajaguars.com/news/2026/11/12/football-battle-for-the-belt-returns-to-mobile-saturday-night.aspx",
+   "date": "2026-11-12T15:10:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/12/Game_Week_G10-_Web.png"
   }
  ],
  "nextOpponent": {

@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-11T20:48:21.302Z",
+ "updatedAt": "2026-12-13T02:51:03.026Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1063,25 +1063,31 @@
      "teamId": "2247",
      "team": "Georgia St",
      "conf": "1-0",
-     "overall": "4-7"
+     "overall": "5-7"
     },
     {
      "teamId": "2433",
      "team": "UL Monroe",
      "conf": "0-1",
-     "overall": "2-10"
+     "overall": "2-11"
     },
     {
      "teamId": "2032",
      "team": "Arkansas St",
      "conf": "0-0",
-     "overall": "9-2"
+     "overall": "9-3"
     },
     {
      "teamId": "295",
      "team": "Old Dominion",
      "conf": "0-0",
-     "overall": "8-2"
+     "overall": "8-3"
+    },
+    {
+     "teamId": "2348",
+     "team": "Louisiana Tech",
+     "conf": "0-0",
+     "overall": "8-4"
     },
     {
      "teamId": "2026",
@@ -1096,12 +1102,6 @@
      "overall": "7-4"
     },
     {
-     "teamId": "2348",
-     "team": "Louisiana Tech",
-     "conf": "0-0",
-     "overall": "7-4"
-    },
-    {
      "teamId": "6",
      "team": "South Alabama",
      "conf": "0-0",
@@ -1111,7 +1111,7 @@
      "teamId": "276",
      "team": "Marshall",
      "conf": "0-0",
-     "overall": "5-5"
+     "overall": "6-5"
     },
     {
      "teamId": "324",
@@ -1120,10 +1120,10 @@
      "overall": "5-6"
     },
     {
-     "teamId": "290",
-     "team": "GA Southern",
+     "teamId": "2653",
+     "team": "Troy",
      "conf": "0-0",
-     "overall": "5-7"
+     "overall": "5-6"
     },
     {
      "teamId": "2572",
@@ -1132,16 +1132,16 @@
      "overall": "5-7"
     },
     {
-     "teamId": "2653",
-     "team": "Troy",
+     "teamId": "290",
+     "team": "GA Southern",
      "conf": "0-0",
-     "overall": "4-6"
+     "overall": "5-8"
     },
     {
      "teamId": "309",
      "team": "Louisiana",
      "conf": "0-0",
-     "overall": "3-6"
+     "overall": "3-7"
     }
    ]
   }
