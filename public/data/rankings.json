@@ -2033,9 +2033,254 @@
    }
   ]
  },
- "updatedAt": "2026-12-06T17:05:20.689Z",
+ "updatedAt": "2026-12-13T17:34:04.547Z",
  "mbb": {
   "weeks": [
+   {
+    "id": "2026-12-13",
+    "postedAt": "2026-12-13T17:34:04.547Z",
+    "source": "formula",
+    "rows": [
+     {
+      "rank": 1,
+      "formulaRank": 1,
+      "teamId": "2032",
+      "team": "Arkansas State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+      "record": "9-3",
+      "conf": "0-0",
+      "last": {
+       "result": "L",
+       "score": "84-96",
+       "opp": "St Thomas",
+       "at": "at",
+       "date": "2026-12-12T20:00Z"
+      },
+      "score": 0.674
+     },
+     {
+      "rank": 2,
+      "formulaRank": 2,
+      "teamId": "295",
+      "team": "Old Dominion",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+      "record": "8-3",
+      "conf": "0-0",
+      "last": {
+       "result": "L",
+       "score": "70-79",
+       "opp": "George Mason",
+       "at": "at",
+       "date": "2026-12-12T17:30Z"
+      },
+      "score": 0.654
+     },
+     {
+      "rank": 3,
+      "formulaRank": 3,
+      "teamId": "2348",
+      "team": "Louisiana Tech",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+      "record": "8-4",
+      "conf": "0-0",
+      "last": {
+       "result": "W",
+       "score": "64-61",
+       "opp": "SF Austin",
+       "at": "vs",
+       "date": "2026-12-12T21:00Z"
+      },
+      "score": 0.635
+     },
+     {
+      "rank": 4,
+      "formulaRank": 4,
+      "teamId": "256",
+      "team": "James Madison",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+      "record": "7-4",
+      "conf": "0-0",
+      "last": {
+       "result": "W",
+       "score": "78-65",
+       "opp": "NC A&T",
+       "at": "at",
+       "date": "2026-12-10T00:00Z"
+      },
+      "score": 0.604
+     },
+     {
+      "rank": 5,
+      "formulaRank": 5,
+      "teamId": "2026",
+      "team": "App State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+      "record": "7-4",
+      "conf": "0-0",
+      "last": {
+       "result": "L",
+       "score": "65-76",
+       "opp": "Kentucky",
+       "at": "at",
+       "date": "2026-12-05T18:00Z"
+      },
+      "score": 0.6
+     },
+     {
+      "rank": 6,
+      "formulaRank": 6,
+      "teamId": "2247",
+      "team": "Georgia State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+      "record": "5-7",
+      "conf": "1-0",
+      "last": {
+       "result": "W",
+       "score": "85-80",
+       "opp": "Texas Southern",
+       "at": "vs",
+       "date": "2026-12-12T20:25Z"
+      },
+      "score": 0.586
+     },
+     {
+      "rank": 7,
+      "formulaRank": 7,
+      "teamId": "276",
+      "team": "Marshall",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+      "record": "6-5",
+      "conf": "0-0",
+      "last": {
+       "result": "W",
+       "score": "115-70",
+       "opp": "KCU",
+       "at": "vs",
+       "date": "2026-12-13T00:00Z"
+      },
+      "score": 0.564
+     },
+     {
+      "rank": 8,
+      "formulaRank": 8,
+      "teamId": "6",
+      "team": "South Alabama",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+      "record": "7-5",
+      "conf": "0-0",
+      "last": {
+       "result": "W",
+       "score": "75-65",
+       "opp": "UTSA",
+       "at": "vs",
+       "date": "2026-12-05T20:00Z"
+      },
+      "score": 0.556
+     },
+     {
+      "rank": 9,
+      "formulaRank": 9,
+      "teamId": "2653",
+      "team": "Troy",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+      "record": "5-6",
+      "conf": "0-0",
+      "last": {
+       "result": "W",
+       "score": "84-74",
+       "opp": "MS for Women",
+       "at": "vs",
+       "date": "2026-12-12T21:30Z"
+      },
+      "score": 0.46
+     },
+     {
+      "rank": 10,
+      "formulaRank": 10,
+      "teamId": "324",
+      "team": "Coastal Carolina",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+      "record": "5-6",
+      "conf": "0-0",
+      "last": {
+       "result": "W",
+       "score": "59-53",
+       "opp": "East Carolina",
+       "at": "at",
+       "date": "2026-12-10T00:00Z"
+      },
+      "score": 0.455
+     },
+     {
+      "rank": 11,
+      "formulaRank": 11,
+      "teamId": "290",
+      "team": "Georgia Southern",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+      "record": "5-8",
+      "conf": "0-0",
+      "last": {
+       "result": "L",
+       "score": "68-78",
+       "opp": "UNC Wilmington",
+       "at": "vs",
+       "date": "2026-12-12T22:00Z"
+      },
+      "score": 0.442
+     },
+     {
+      "rank": 12,
+      "formulaRank": 12,
+      "teamId": "2572",
+      "team": "Southern Miss",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+      "record": "5-7",
+      "conf": "0-0",
+      "last": {
+       "result": "L",
+       "score": "68-83",
+       "opp": "McNeese",
+       "at": "at",
+       "date": "2026-12-11T00:30Z"
+      },
+      "score": 0.411
+     },
+     {
+      "rank": 13,
+      "formulaRank": 13,
+      "teamId": "309",
+      "team": "Louisiana",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+      "record": "3-7-1",
+      "conf": "0-0",
+      "last": {
+       "result": "L",
+       "score": "67-68",
+       "opp": "Oral Roberts",
+       "at": "at",
+       "date": "2026-12-12T20:00Z"
+      },
+      "score": 0.388
+     },
+     {
+      "rank": 14,
+      "formulaRank": 14,
+      "teamId": "2433",
+      "team": "UL Monroe",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+      "record": "2-11",
+      "conf": "0-1",
+      "last": {
+       "result": "L",
+       "score": "58-85",
+       "opp": "Ole Miss",
+       "at": "vs",
+       "date": "2026-12-12T19:00Z"
+      },
+      "score": 0.203
+     }
+    ]
+   },
    {
     "id": "2026-12-06",
     "postedAt": "2026-12-06T17:05:20.689Z",
