@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-16T12:21:36.875Z",
+ "updatedAt": "2026-12-16T21:42:01.365Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2310,6 +2310,13 @@
   }
  ],
  "news": [
+  {
+   "title": "South Alabama to open 2027 football season against SEC power",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-to-open-2027-football-season-against-sec-power.html",
+   "date": "2026-12-16T19:24:44.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/X6WBMEDKDZE65BPNWXQR75WJMA.jpg?auth=f70ea31563bb79a0608977e2ce700c338cfc649b8696ddba626286d625a344a9&smart=true&height=1200"
+  },
   {
    "title": "2026 CFP, bowl game picks: We predicted the score of every game",
    "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
