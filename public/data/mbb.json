@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-13T02:51:03.026Z",
+ "updatedAt": "2026-12-16T01:07:40.831Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1084,16 +1084,16 @@
      "overall": "8-3"
     },
     {
-     "teamId": "2348",
-     "team": "Louisiana Tech",
+     "teamId": "2026",
+     "team": "App State",
      "conf": "0-0",
      "overall": "8-4"
     },
     {
-     "teamId": "2026",
-     "team": "App State",
+     "teamId": "2348",
+     "team": "Louisiana Tech",
      "conf": "0-0",
-     "overall": "7-4"
+     "overall": "8-4"
     },
     {
      "teamId": "256",
@@ -1117,19 +1117,19 @@
      "teamId": "324",
      "team": "Coastal",
      "conf": "0-0",
-     "overall": "5-6"
+     "overall": "6-6"
+    },
+    {
+     "teamId": "2572",
+     "team": "Southern Miss",
+     "conf": "0-0",
+     "overall": "6-7"
     },
     {
      "teamId": "2653",
      "team": "Troy",
      "conf": "0-0",
      "overall": "5-6"
-    },
-    {
-     "teamId": "2572",
-     "team": "Southern Miss",
-     "conf": "0-0",
-     "overall": "5-7"
     },
     {
      "teamId": "290",
@@ -1147,6 +1147,20 @@
   }
  ],
  "news": [
+  {
+   "title": "Langsy leads South Alabama against Arkansas State after 29-point showing",
+   "url": "http://www.espn.com/ncb/preview?gameId=401911948",
+   "date": "2026-12-15T09:43:33Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911948.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
+   "title": "Men's Basketball Opens Sun Belt Play at Arkansas State Wednesday",
+   "url": "https://usajaguars.com/news/2026/12/14/mens-basketball-opens-sun-belt-play-at-arkansas-state-wednesday.aspx",
+   "date": "2026-12-14T20:58:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/14/MLVD6133.jpg"
+  },
   {
    "title": "Jags Take Down UTSA for Fifth Straight Win at Mitchell Center",
    "url": "https://usajaguars.com/news/2026/12/5/mens-basketball-jaguars-take-down-utsa-for-fifth-straight-win-at-mitchell-center.aspx",
@@ -1232,13 +1246,6 @@
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/26/FAMUA_105.jpg"
   },
   {
-   "title": "Jalen Langsy’s 25 lead South Alabama past Florida A&M 74-49",
-   "url": "http://www.espn.com/ncb/recap?gameId=401929421",
-   "date": "2026-11-25T04:58:44Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929421.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
    "title": "South Alabama Rolls Past Florida A&M for Fourth Straight Home Win",
    "url": "https://usajaguars.com/news/2026/11/24/mens-basketball-south-alabama-rolls-past-florida-am-for-fourth-straight-home-win.aspx",
    "date": "2026-11-25T04:44:00.000Z",
@@ -1265,13 +1272,6 @@
    "date": "2026-11-22T05:55:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/22/IMG_8681.jpg"
-  },
-  {
-   "title": "Jags Fall to Hot-Shooting SMU in Dallas",
-   "url": "https://usajaguars.com/news/2026/11/20/mens-basketball-jags-fall-to-unbeaten-smu-in-dallas.aspx",
-   "date": "2026-11-21T03:41:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/20/DSC04567.jpg"
   }
  ],
  "nextOpponent": {
