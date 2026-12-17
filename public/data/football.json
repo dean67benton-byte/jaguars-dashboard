@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-16T21:42:01.365Z",
+ "updatedAt": "2026-12-17T02:21:38.802Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -317,8 +317,8 @@
    "venue": "Hiram Bithorn Stadium",
    "city": "San Juan",
    "tv": "CBSSN",
-   "status": "pre",
-   "statusDetail": "12/16 - 7:30 PM EST"
+   "status": "in",
+   "statusDetail": "14:12 - 3rd"
   }
  ],
  "roster": [
