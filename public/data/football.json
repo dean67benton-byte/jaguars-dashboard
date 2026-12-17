@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-17T09:45:06.125Z",
+ "updatedAt": "2026-12-17T16:31:26.692Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2322,6 +2322,13 @@
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/17/DSC09114.jpg"
   },
   {
+   "title": "Fresno State defeats South Alabama 38-7 in first bowl game played in Puerto Rico",
+   "url": "http://www.espn.com/ncf/recap?gameId=401932016",
+   "date": "2026-12-17T04:23:32Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401932016.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "South Alabama thumped in San Juan Bowl by Fresno State",
    "url": "https://www.al.com/sports/2026/12/south-alabama-thumped-in-san-juan-bowl-by-fresno-state.html",
    "date": "2026-12-17T04:06:36.000Z",
@@ -2329,18 +2336,25 @@
    "image": "https://www.al.com/resizer/v2/Q355KLHROZEQRDQO7LIWZ3YVFI.jpg?auth=a65c0fa71d548d4c75abc10131d6d96376a6c81283f19f4f964e01a8f070a994&smart=true&height=1200"
   },
   {
+   "title": "South Alabama Jaguars vs. Fresno State Bulldogs: Full Highlights",
+   "url": "https://www.espn.com/video/clip/_/id/50805999/full-highlights",
+   "date": "2026-12-17T04:01:25Z",
+   "source": "ESPN",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/a062e22d-3731-4fe3-9707-17c5b3d3b834/a062e22d-3731-4fe3-9707-17c5b3d3b834.jpg"
+  },
+  {
+   "title": "2026 CFP, bowl game picks: We predicted the score of every game",
+   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "date": "2026-12-17T03:46:37Z",
+   "source": "ESPN",
+   "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
+  },
+  {
    "title": "South Alabama to open 2027 football season against SEC power",
    "url": "https://www.al.com/sports/2026/12/south-alabama-to-open-2027-football-season-against-sec-power.html",
    "date": "2026-12-16T19:24:44.000Z",
    "source": "AL.com",
    "image": "https://www.al.com/resizer/v2/X6WBMEDKDZE65BPNWXQR75WJMA.jpg?auth=f70ea31563bb79a0608977e2ce700c338cfc649b8696ddba626286d625a344a9&smart=true&height=1200"
-  },
-  {
-   "title": "2026 CFP, bowl game picks: We predicted the score of every game",
-   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "date": "2026-12-16T05:42:43Z",
-   "source": "ESPN",
-   "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
   },
   {
    "title": "South Alabama and Fresno State Slated for San Juan Bowl",
@@ -2509,20 +2523,6 @@
    "date": "2026-11-19T19:00:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/19/Game_Week_G11-_Web.png"
-  },
-  {
-   "title": "Sun Belt matchup features South Alabama squaring off against Southern Miss",
-   "url": "http://www.espn.com/ncf/preview?gameId=401871101",
-   "date": "2026-11-16T20:46:44Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401871101.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "title": "Rapid reaction: what we learned from the Troy game",
-   "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-rapid-reaction-troy-week11-2026",
-   "source": "Diehard Sports Network",
-   "date": "2026-11-15T10:00:00.000Z",
-   "image": "https://cdn.sanity.io/images/iahnmtcr/production/549e2c1df913c42fc04cdd9c03b53f954c7a197c-2000x1333.webp?rect=0,142,2000,1050&w=1200&h=630&fit=crop"
   }
  ],
  "nextOpponent": {
