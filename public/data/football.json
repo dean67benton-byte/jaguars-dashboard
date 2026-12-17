@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-17T02:21:38.802Z",
+ "updatedAt": "2026-12-17T09:45:06.125Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -309,7 +309,8 @@
     "name": "Fresno State Bulldogs",
     "short": "Fresno St",
     "abbr": "FRES",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png"
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+    "record": "7-6"
    },
    "home": false,
    "neutral": true,
@@ -317,8 +318,11 @@
    "venue": "Hiram Bithorn Stadium",
    "city": "San Juan",
    "tv": "CBSSN",
-   "status": "in",
-   "statusDetail": "14:12 - 3rd"
+   "status": "post",
+   "statusDetail": "Final",
+   "usScore": 7,
+   "oppScore": 38,
+   "result": "L"
   }
  ],
  "roster": [
@@ -2280,7 +2284,7 @@
      "teamId": "6",
      "team": "South Alabama",
      "conf": "5-3",
-     "overall": "7-5"
+     "overall": "7-6"
     },
     {
      "teamId": "2032",
@@ -2310,6 +2314,20 @@
   }
  ],
  "news": [
+  {
+   "title": "South Alabama Falls in Historic TransPerfect San Juan Bowl Game",
+   "url": "https://usajaguars.com/news/2026/12/16/football-south-alabama-falls-in-historic-transperfect-san-juan-bowl-game.aspx",
+   "date": "2026-12-17T05:26:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/17/DSC09114.jpg"
+  },
+  {
+   "title": "South Alabama thumped in San Juan Bowl by Fresno State",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-thumped-in-san-juan-bowl-by-fresno-state.html",
+   "date": "2026-12-17T04:06:36.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/Q355KLHROZEQRDQO7LIWZ3YVFI.jpg?auth=a65c0fa71d548d4c75abc10131d6d96376a6c81283f19f4f964e01a8f070a994&smart=true&height=1200"
+  },
   {
    "title": "South Alabama to open 2027 football season against SEC power",
    "url": "https://www.al.com/sports/2026/12/south-alabama-to-open-2027-football-season-against-sec-power.html",
@@ -2500,25 +2518,11 @@
    "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401871101.png?templateId=espn.applewatch.awayhome.1"
   },
   {
-   "title": "Trae'von Dunbar Crowned Sun Belt Offensive Player of the Week",
-   "url": "https://usajaguars.com/news/2026/11/16/football-trae-von-dunbar-crowned-sun-belt-offensive-player-of-the-week.aspx",
-   "date": "2026-11-16T19:11:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/16/IMG_8757.jpg"
-  },
-  {
    "title": "Rapid reaction: what we learned from the Troy game",
    "url": "https://www.diehardsportsnetwork.com/south-alabama/southalabama-rapid-reaction-troy-week11-2026",
    "source": "Diehard Sports Network",
    "date": "2026-11-15T10:00:00.000Z",
    "image": "https://cdn.sanity.io/images/iahnmtcr/production/549e2c1df913c42fc04cdd9c03b53f954c7a197c-2000x1333.webp?rect=0,142,2000,1050&w=1200&h=630&fit=crop"
-  },
-  {
-   "title": "Troy Trojans vs. South Alabama Jaguars: Full Highlights",
-   "url": "https://www.espn.com/video/clip/_/id/50486689/full-highlights",
-   "date": "2026-11-15T03:26:22Z",
-   "source": "ESPN",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1115/5d2b1b4d-4504-48bc-8174-74101c432b78/5d2b1b4d-4504-48bc-8174-74101c432b78.jpg"
   }
  ],
  "nextOpponent": {
