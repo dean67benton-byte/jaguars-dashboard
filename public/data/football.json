@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-17T16:31:26.692Z",
+ "updatedAt": "2026-12-18T00:33:56.014Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2315,6 +2315,13 @@
  ],
  "news": [
   {
+   "title": "South Alabama offensive lineman set to enter transfer portal",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-offensive-lineman-set-to-enter-transfer-portal.html",
+   "date": "2026-12-17T17:47:29.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/JC52ONEPV5G2BLFSBFPBAMIBYA.jpg?auth=f63d438e45c72e78c8db9f1dff82dfa42ff7f25149a627f43481693a62c41cd5&smart=true&height=1200"
+  },
+  {
    "title": "South Alabama Falls in Historic TransPerfect San Juan Bowl Game",
    "url": "https://usajaguars.com/news/2026/12/16/football-south-alabama-falls-in-historic-transperfect-san-juan-bowl-game.aspx",
    "date": "2026-12-17T05:26:00.000Z",
@@ -2516,13 +2523,6 @@
    "source": "Diehard Sports Network",
    "date": "2026-11-20T18:00:00.000Z",
    "image": "https://cdn.sanity.io/images/iahnmtcr/production/bd3880a391460fe54fbe51b4dfb7b6714b767bb7-1671x941.png?rect=0,33,1671,877&w=1200&h=630&fit=crop"
-  },
-  {
-   "title": "Football Travels to Southern Miss for Final Road Test",
-   "url": "https://usajaguars.com/news/2026/11/19/football-travels-to-southern-miss-for-final-road-test.aspx",
-   "date": "2026-11-19T19:00:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/19/Game_Week_G11-_Web.png"
   }
  ],
  "nextOpponent": {
