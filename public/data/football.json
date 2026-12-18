@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-18T06:32:21.670Z",
+ "updatedAt": "2026-12-18T18:52:22.888Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2315,6 +2315,13 @@
  ],
  "news": [
   {
+   "title": "Details of South Alabama football coach Major Applewhite’s contract extension revealed",
+   "url": "https://www.al.com/sports/2026/12/details-of-south-alabama-football-coach-major-applewhites-contract-extension-revealed.html",
+   "date": "2026-12-18T11:00:00.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/FZHQNGP6EVCEBDBU6I6DWMY4OQ.jpg?auth=fcb379d9ed65dc5de8c92799aee2b48ad43cdde51fd6a417ffe249666aaa127f&smart=true&height=1200"
+  },
+  {
    "title": "South Alabama offensive lineman set to enter transfer portal",
    "url": "https://www.al.com/sports/2026/12/south-alabama-offensive-lineman-set-to-enter-transfer-portal.html",
    "date": "2026-12-17T17:47:29.000Z",
@@ -2397,13 +2404,6 @@
    "date": "2026-12-11T20:15:02.000Z",
    "source": "AL.com",
    "image": "https://www.al.com/resizer/v2/26H6ZIVZBRGDTKVJ5NUC3KAJO4.JPG?auth=0d6e7f90ef3e075065da45a71b7bbfd0e4e7c8c849dc35e84ae7e42389ce3330&smart=true&height=1200"
-  },
-  {
-   "title": "South Alabama’s Major Applewhite addresses SEC coaching rumors’",
-   "url": "https://www.al.com/sports/2026/12/south-alabamas-major-applewhite-on-sec-coaching-rumors-im-focused-on-being-the-head-coach-here.html",
-   "date": "2026-12-11T18:40:13.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/YYIC47KOXJFEDE5PH7GGV547HQ.jpg?auth=ba182222b044c48cbc66a557e4da53e52cecc3737d0b3bb450002b2acbb146ff&smart=true&height=1200"
   },
   {
    "title": "South Alabama Accepts Invite to TransPerfect San Juan Bowl in Puerto Rico",

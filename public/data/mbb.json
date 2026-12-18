@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-18T06:32:21.670Z",
+ "updatedAt": "2026-12-18T18:52:22.888Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1152,6 +1152,13 @@
  ],
  "news": [
   {
+   "title": "Old Dominion plays South Alabama, aims to end road slide",
+   "url": "http://www.espn.com/ncb/preview?gameId=401911956",
+   "date": "2026-12-18T09:46:07Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911956.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "Geathers scores 20, Arkansas State knocks off South Alabama 83-53",
    "url": "http://www.espn.com/ncb/recap?gameId=401911948",
    "date": "2026-12-17T09:13:32Z",
@@ -1246,13 +1253,6 @@
    "title": "Langsy’s 33 lead South Alabama over South Dakota State 82-72",
    "url": "http://www.espn.com/ncb/recap?gameId=401929413",
    "date": "2026-11-29T01:58:32Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929413.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "title": "South Dakota State faces South Alabama",
-   "url": "http://www.espn.com/ncb/preview?gameId=401929413",
-   "date": "2026-11-28T09:45:01Z",
    "source": "ESPN",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929413.png?templateId=espn.applewatch.awayhome.1"
   },
