@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-19T07:51:31.409Z",
+ "updatedAt": "2026-12-19T14:07:13.654Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1152,18 +1152,18 @@
  ],
  "news": [
   {
+   "title": "Old Dominion visits South Alabama on 4-game road skid",
+   "url": "http://www.espn.com/ncb/preview?gameId=401911956",
+   "date": "2026-12-19T09:46:33Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911956.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "Jaguars Welcome Old Dominion for Sun Belt Home Opener",
    "url": "https://usajaguars.com/news/2026/12/18/mens-basketball-jaguars-welcome-old-dominion-for-sun-belt-home-opener.aspx",
    "date": "2026-12-18T23:46:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/18/FAMUA_051.jpg"
-  },
-  {
-   "title": "Old Dominion plays South Alabama, aims to end road slide",
-   "url": "http://www.espn.com/ncb/preview?gameId=401911956",
-   "date": "2026-12-18T09:46:07Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911956.png?templateId=espn.applewatch.awayhome.1"
   },
   {
    "title": "Geathers scores 20, Arkansas State knocks off South Alabama 83-53",
