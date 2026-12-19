@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-18T22:45:30.299Z",
+ "updatedAt": "2026-12-19T02:06:37.683Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1097,7 +1097,7 @@
      "teamId": "2247",
      "team": "Georgia St",
      "conf": "1-1",
-     "overall": "5-8"
+     "overall": "5-9"
     },
     {
      "teamId": "2433",
@@ -1151,6 +1151,13 @@
   }
  ],
  "news": [
+  {
+   "title": "Jaguars Welcome Old Dominion for Sun Belt Home Opener",
+   "url": "https://usajaguars.com/news/2026/12/18/mens-basketball-jaguars-welcome-old-dominion-for-sun-belt-home-opener.aspx",
+   "date": "2026-12-18T23:46:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/18/FAMUA_051.jpg"
+  },
   {
    "title": "Old Dominion plays South Alabama, aims to end road slide",
    "url": "http://www.espn.com/ncb/preview?gameId=401911956",
@@ -1283,13 +1290,6 @@
    "date": "2026-11-24T02:30:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/23/DSC05692__1_.jpg"
-  },
-  {
-   "title": "Law, Langsy Score 20 Apiece as Jags Top West Florida",
-   "url": "https://usajaguars.com/news/2026/11/22/mens-basketball-law-langsy-score-20-apiece-as-jags-top-west-florida.aspx",
-   "date": "2026-11-23T01:42:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/22/DSC05658.jpg"
   }
  ],
  "nextOpponent": {
