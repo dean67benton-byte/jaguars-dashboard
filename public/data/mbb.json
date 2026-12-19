@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-19T14:07:13.654Z",
+ "updatedAt": "2026-12-19T18:23:16.153Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -323,7 +323,7 @@
   },
   {
    "id": "401911956",
-   "date": "2026-12-19T21:30Z",
+   "date": "2026-12-19T22:30Z",
    "timeTbd": false,
    "opponent": {
     "id": "295",
@@ -339,7 +339,7 @@
    "city": "Mobile, AL",
    "tv": "ESPN+",
    "status": "pre",
-   "statusDetail": "12/19 - 4:30 PM EST"
+   "statusDetail": "12/19 - 5:30 PM EST"
   },
   {
    "id": "401930569",
@@ -396,6 +396,7 @@
    "conference": true,
    "venue": "Holmes Convocation Center",
    "city": "Boone, NC",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "1/2 - 1:00 PM EST"
   },
