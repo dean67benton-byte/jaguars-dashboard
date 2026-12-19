@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-19T18:23:16.153Z",
+ "updatedAt": "2026-12-19T22:05:51.370Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -9,7 +9,7 @@
   "abbr": "USA",
   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
   "record": "7-6",
-  "standingSummary": "10th in Sun Belt"
+  "standingSummary": "9th in Sun Belt"
  },
  "events": [
   {
@@ -1065,22 +1065,10 @@
    "name": "Sun Belt Conference",
    "rows": [
     {
-     "teamId": "2032",
-     "team": "Arkansas St",
-     "conf": "1-0",
-     "overall": "10-3"
-    },
-    {
      "teamId": "2348",
      "team": "Louisiana Tech",
      "conf": "1-0",
      "overall": "9-4"
-    },
-    {
-     "teamId": "256",
-     "team": "James Madison",
-     "conf": "1-0",
-     "overall": "8-4"
     },
     {
      "teamId": "276",
@@ -1095,6 +1083,18 @@
      "overall": "7-6"
     },
     {
+     "teamId": "2032",
+     "team": "Arkansas St",
+     "conf": "2-0",
+     "overall": "11-3"
+    },
+    {
+     "teamId": "256",
+     "team": "James Madison",
+     "conf": "2-0",
+     "overall": "9-4"
+    },
+    {
      "teamId": "2247",
      "team": "Georgia St",
      "conf": "1-1",
@@ -1105,6 +1105,12 @@
      "team": "UL Monroe",
      "conf": "1-1",
      "overall": "3-11"
+    },
+    {
+     "teamId": "290",
+     "team": "GA Southern",
+     "conf": "0-2",
+     "overall": "5-10"
     },
     {
      "teamId": "295",
@@ -1119,16 +1125,16 @@
      "overall": "7-6"
     },
     {
+     "teamId": "2572",
+     "team": "Southern Miss",
+     "conf": "0-1",
+     "overall": "6-8"
+    },
+    {
      "teamId": "2653",
      "team": "Troy",
      "conf": "0-1",
      "overall": "5-7"
-    },
-    {
-     "teamId": "290",
-     "team": "GA Southern",
-     "conf": "0-1",
-     "overall": "5-9"
     },
     {
      "teamId": "309",
@@ -1141,12 +1147,6 @@
      "team": "App State",
      "conf": "0-0",
      "overall": "8-4"
-    },
-    {
-     "teamId": "2572",
-     "team": "Southern Miss",
-     "conf": "0-0",
-     "overall": "6-7"
     }
    ]
   }
