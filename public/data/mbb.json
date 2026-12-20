@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-20T00:54:48.823Z",
+ "updatedAt": "2026-12-20T06:15:54.328Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1157,6 +1157,27 @@
  ],
  "news": [
   {
+   "title": "South Alabama basketball suffers 2nd straight blowout loss vs. ODU",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-basketball-suffers-2nd-straight-blowout-loss-vs-odu.html",
+   "date": "2026-12-20T05:54:32.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/FIEDLA6MCRC5BIY2G2EZ46UTSY.jpg?auth=f0977911d9471cbb893da5e2726c2e24c78a0f66b06736382c9efb952d68623a&smart=true&height=1200"
+  },
+  {
+   "title": "Men's Basketball Drops Conference Home Opener to Old Dominion, 84-56",
+   "url": "https://usajaguars.com/news/2026/12/19/mens-basketball-drops-conference-home-opener-to-old-dominion-84-56.aspx",
+   "date": "2026-12-20T02:02:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/19/DSC00324.jpg"
+  },
+  {
+   "title": "Old Dominion Monarchs vs. South Alabama Jaguars: Game Highlights",
+   "url": "https://www.espn.com/video/clip/_/id/50832391/game-highlights",
+   "date": "2026-12-20T00:29:41Z",
+   "source": "ESPN",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/6e6c07c7-4dd3-43cd-9303-e729802c766e/6e6c07c7-4dd3-43cd-9303-e729802c766e.jpg"
+  },
+  {
    "title": "Old Dominion visits South Alabama on 4-game road skid",
    "url": "http://www.espn.com/ncb/preview?gameId=401911956",
    "date": "2026-12-19T09:46:33Z",
@@ -1262,13 +1283,6 @@
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/DSC06388__1_.jpg"
   },
   {
-   "title": "Langsy’s 33 lead South Alabama over South Dakota State 82-72",
-   "url": "http://www.espn.com/ncb/recap?gameId=401929413",
-   "date": "2026-11-29T01:58:32Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929413.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
    "title": "South Alabama Falls to Fresno State in Second Line Showcase Opener",
    "url": "https://usajaguars.com/news/2026/11/27/mens-basketball-south-alabama-falls-to-fresno-state-in-second-line-showcase-opener.aspx",
    "date": "2026-11-28T01:53:00.000Z",
@@ -1288,13 +1302,6 @@
    "date": "2026-11-25T04:44:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/24/DSC07163.jpg"
-  },
-  {
-   "title": "Men’s Basketball Hosts Florida A&M, Eyes Fourth Straight Home Win",
-   "url": "https://usajaguars.com/news/2026/11/23/mens-basketball-mens-basketball-hosts-florida-am-eyes-fourth-straight-home-win.aspx",
-   "date": "2026-11-24T02:30:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/23/DSC05692__1_.jpg"
   }
  ],
  "nextOpponent": {
