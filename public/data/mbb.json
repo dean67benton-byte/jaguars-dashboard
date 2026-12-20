@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-20T06:15:54.328Z",
+ "updatedAt": "2026-12-20T18:20:00.612Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1171,6 +1171,13 @@
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/19/DSC00324.jpg"
   },
   {
+   "title": "Turner scores 20, Old Dominion takes down South Alabama 84-56",
+   "url": "http://www.espn.com/ncb/recap?gameId=401911956",
+   "date": "2026-12-20T00:58:32Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911956.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "Old Dominion Monarchs vs. South Alabama Jaguars: Game Highlights",
    "url": "https://www.espn.com/video/clip/_/id/50832391/game-highlights",
    "date": "2026-12-20T00:29:41Z",
@@ -1260,13 +1267,6 @@
    "date": "2026-12-05T22:12:13Z",
    "source": "ESPN",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/8c18683e-aa12-4867-b2b6-54fdb4d90949/8c18683e-aa12-4867-b2b6-54fdb4d90949.jpg"
-  },
-  {
-   "title": "Langsy leads South Alabama against UTSA",
-   "url": "http://www.espn.com/ncb/preview?gameId=401929621",
-   "date": "2026-12-05T09:45:05Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929621.png?templateId=espn.applewatch.awayhome.1"
   },
   {
    "title": "South Alabama Hosts UTSA Saturday at the Mitchell Center",
