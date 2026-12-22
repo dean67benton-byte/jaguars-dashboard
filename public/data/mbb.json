@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-21T18:55:04.046Z",
+ "updatedAt": "2026-12-22T08:50:49.006Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1072,7 +1072,7 @@
      "teamId": "2026",
      "team": "App State",
      "conf": "1-0",
-     "overall": "9-4"
+     "overall": "9-5"
     },
     {
      "teamId": "2032",
@@ -1138,7 +1138,7 @@
      "teamId": "2653",
      "team": "Troy",
      "conf": "0-2",
-     "overall": "5-8"
+     "overall": "6-8"
     },
     {
      "teamId": "290",

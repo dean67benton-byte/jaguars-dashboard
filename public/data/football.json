@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-21T18:55:04.046Z",
+ "updatedAt": "2026-12-22T08:50:49.006Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2237,7 +2237,7 @@
      "teamId": "2026",
      "team": "App State",
      "conf": "4-4",
-     "overall": "7-5"
+     "overall": "8-5"
     },
     {
      "teamId": "276",
@@ -2315,9 +2315,16 @@
  ],
  "news": [
   {
+   "title": "Who are the top players from every bowl game?",
+   "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "date": "2026-12-21T23:44:26Z",
+   "source": "ESPN",
+   "image": "https://a.espncdn.com/photo/2026/1221/r1763028_1080x608_16-9.jpg"
+  },
+  {
    "title": "2026 CFP, bowl game picks: We predicted the score of every game",
    "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "date": "2026-12-18T23:03:04Z",
+   "date": "2026-12-21T23:40:31Z",
    "source": "ESPN",
    "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
   },
@@ -2502,13 +2509,6 @@
    "date": "2026-11-22T00:39:32Z",
    "source": "ESPN",
    "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401871101.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "title": "South Alabama Jaguars vs. Southern Miss Golden Eagles: Full Highlights",
-   "url": "https://www.espn.com/video/clip/_/id/50556319/full-highlights",
-   "date": "2026-11-22T00:34:32Z",
-   "source": "ESPN",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1122/7aa1ea29-3f5f-41c7-8340-b81f9ec14278/7aa1ea29-3f5f-41c7-8340-b81f9ec14278.jpg"
   },
   {
    "title": "South Alabama lands JUCO edge Tyler Jenkins-Blount",
