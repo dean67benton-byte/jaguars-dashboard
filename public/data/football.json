@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-22T08:50:49.006Z",
+ "updatedAt": "2026-12-22T16:43:23.957Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2399,13 +2399,6 @@
    "image": "https://cdn.sanity.io/images/iahnmtcr/production/1e363dfd169b23ba0b44c92d22d7228bbf192bee-1670x941.png?rect=0,33,1670,877&w=1200&h=630&fit=crop"
   },
   {
-   "title": "South Alabama football focused on finishing strong in Puerto Rico",
-   "url": "https://www.al.com/sports/2026/12/bowl-anxiety-out-of-the-way-south-alabama-focused-on-finishing-strong-in-puerto-rico.html",
-   "date": "2026-12-15T11:00:00.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/6BQILCIEBVAAHJE7JAV26Y7OFE.jpg?auth=20a751503fcd0b231739c8af156db5f4faac2849cd99c876e674dcfba84fe8a0&smart=true&height=1200"
-  },
-  {
    "title": "Tyson Kee Named To AFCA 35 Under 35 Leadership Institute",
    "url": "https://usajaguars.com/news/2026/12/14/football-tyson-kee-named-to-afca-35-under-35.aspx",
    "date": "2026-12-14T15:55:00.000Z",
@@ -2523,6 +2516,13 @@
    "source": "Diehard Sports Network",
    "date": "2026-11-20T18:00:00.000Z",
    "image": "https://cdn.sanity.io/images/iahnmtcr/production/bd3880a391460fe54fbe51b4dfb7b6714b767bb7-1671x941.png?rect=0,33,1671,877&w=1200&h=630&fit=crop"
+  },
+  {
+   "title": "Football Travels to Southern Miss for Final Road Test",
+   "url": "https://usajaguars.com/news/2026/11/19/football-travels-to-southern-miss-for-final-road-test.aspx",
+   "date": "2026-11-19T19:00:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/19/Game_Week_G11-_Web.png"
   }
  ],
  "nextOpponent": {
