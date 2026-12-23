@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-22T16:43:23.957Z",
+ "updatedAt": "2026-12-23T02:16:45.843Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1084,25 +1084,25 @@
      "teamId": "256",
      "team": "James Madison",
      "conf": "2-0",
-     "overall": "9-4"
+     "overall": "10-4"
     },
     {
      "teamId": "324",
      "team": "Coastal",
      "conf": "2-0",
-     "overall": "8-6"
+     "overall": "8-7"
     },
     {
      "teamId": "295",
      "team": "Old Dominion",
      "conf": "1-1",
-     "overall": "9-4"
+     "overall": "10-4"
     },
     {
      "teamId": "2348",
      "team": "Louisiana Tech",
      "conf": "1-1",
-     "overall": "9-5"
+     "overall": "10-5"
     },
     {
      "teamId": "276",
@@ -1114,13 +1114,13 @@
      "teamId": "2247",
      "team": "Georgia St",
      "conf": "1-1",
-     "overall": "5-9"
+     "overall": "6-9"
     },
     {
      "teamId": "309",
      "team": "Louisiana",
      "conf": "1-1",
-     "overall": "4-8"
+     "overall": "4-9"
     },
     {
      "teamId": "2433",
@@ -1150,7 +1150,7 @@
      "teamId": "2572",
      "team": "Southern Miss",
      "conf": "0-1",
-     "overall": "6-8"
+     "overall": "6-9"
     }
    ]
   }
