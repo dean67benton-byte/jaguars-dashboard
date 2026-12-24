@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-23T02:16:45.843Z",
+ "updatedAt": "2026-12-24T02:35:19.643Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1078,7 +1078,7 @@
      "teamId": "2032",
      "team": "Arkansas St",
      "conf": "2-0",
-     "overall": "11-3"
+     "overall": "12-3"
     },
     {
      "teamId": "256",
@@ -1108,7 +1108,7 @@
      "teamId": "276",
      "team": "Marshall",
      "conf": "1-1",
-     "overall": "7-6"
+     "overall": "8-6"
     },
     {
      "teamId": "2247",
@@ -1232,13 +1232,6 @@
    "date": "2026-12-16T20:14:43Z",
    "source": "ESPN",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911948.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "title": "South Alabama, Troy men’s basketball set to begin Sun Belt Conference play",
-   "url": "https://www.al.com/sports/2026/12/south-alabama-troy-mens-basketball-set-to-begin-sun-belt-conference-play.html",
-   "date": "2026-12-16T11:00:00.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/KMQCQRAIO5AABLGUIIB2UGFRSI.jpg?auth=2f5bfe5aebd958eafa68cf915b719e2a2ab60e246b0f8990a2c3545698ed1bd5&smart=true&height=1200"
   },
   {
    "title": "Men's Basketball Opens Sun Belt Play at Arkansas State Wednesday",
