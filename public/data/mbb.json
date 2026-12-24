@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-24T02:35:19.643Z",
+ "updatedAt": "2026-12-24T10:16:39.766Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -828,22 +828,22 @@
     {
      "name": "avgRebounds",
      "label": "Rebounds Per Game",
-     "value": "36.2"
+     "value": "34.4"
     },
     {
      "name": "assistTurnoverRatio",
      "label": "Assist To Turnover Ratio",
-     "value": "1.5"
+     "value": "1.4"
     },
     {
      "name": "avgFouls",
      "label": "Fouls Per Game",
-     "value": "13.1"
+     "value": "12.5"
     },
     {
      "name": "gamesPlayed",
      "label": "Games Played",
-     "value": "11"
+     "value": "14"
     },
     {
      "name": "gamesStarted",
@@ -853,22 +853,22 @@
     {
      "name": "minutes",
      "label": "Minutes",
-     "value": "2250"
+     "value": "2850"
     },
     {
      "name": "avgMinutes",
      "label": "Minutes Per Game",
-     "value": "204.5"
+     "value": "203.6"
     },
     {
      "name": "totalRebounds",
      "label": "Rebounds",
-     "value": "398"
+     "value": "482"
     },
     {
      "name": "rebounds",
      "label": "Rebounds",
-     "value": "398"
+     "value": "482"
     }
    ]
   },
@@ -878,152 +878,152 @@
     {
      "name": "freeThrowPct",
      "label": "Free Throw Percentage",
-     "value": "67.2"
+     "value": "68.3"
     },
     {
      "name": "avgFieldGoalsMade",
      "label": "Average Field Goals Made",
-     "value": "29.8"
+     "value": "28.0"
     },
     {
      "name": "avgFieldGoalsAttempted",
      "label": "Average Field Goals Attempted",
-     "value": "59.6"
+     "value": "58.9"
     },
     {
      "name": "avgThreePointFieldGoalsMade",
      "label": "Average 3-Point Field Goals Made",
-     "value": "6.6"
+     "value": "6.4"
     },
     {
      "name": "avgThreePointFieldGoalsAttempted",
      "label": "Average 3-Point Field Goals Attempted",
-     "value": "20.7"
+     "value": "20.4"
     },
     {
      "name": "avgFreeThrowsMade",
      "label": "Average Free Throws Made",
-     "value": "10.6"
+     "value": "11.2"
     },
     {
      "name": "avgFreeThrowsAttempted",
      "label": "Average Free Throws Attempted",
-     "value": "15.8"
+     "value": "16.4"
     },
     {
      "name": "avgPoints",
      "label": "Points Per Game",
-     "value": "76.9"
+     "value": "73.6"
     },
     {
      "name": "avgOffensiveRebounds",
      "label": "Offensive Rebounds Per Game",
-     "value": "10.9"
+     "value": "10.4"
     },
     {
      "name": "avgAssists",
      "label": "Assists Per Game",
-     "value": "15.9"
+     "value": "14.2"
     },
     {
      "name": "avgTurnovers",
      "label": "Turnovers Per Game",
-     "value": "10.5"
+     "value": "10.3"
     },
     {
      "name": "twoPointFieldGoalPct",
      "label": "2-Point Field Goal Percentage",
-     "value": "59.6"
+     "value": "56.3"
     },
     {
      "name": "scoringEfficiency",
      "label": "Scoring Efficiency",
-     "value": "1.290"
+     "value": "1.250"
     },
     {
      "name": "shootingEfficiency",
      "label": "Shooting Efficiency",
-     "value": "0.56"
+     "value": "0.53"
     },
     {
      "name": "fieldGoalPct",
      "label": "Field Goal Percentage",
-     "value": "50.0"
+     "value": "47.6"
     },
     {
      "name": "twoPointFieldGoalsMade",
      "label": "2-Point Field Goals Made",
-     "value": "255.0"
+     "value": "303.0"
     },
     {
      "name": "twoPointFieldGoalsAttempted",
      "label": "2-Point Field Goals Attempted",
-     "value": "428.0"
+     "value": "538.0"
     },
     {
      "name": "points",
      "label": "Points",
-     "value": "846"
+     "value": "1030"
     },
     {
      "name": "offensiveRebounds",
      "label": "Offensive Rebounds",
-     "value": "120"
+     "value": "146"
     },
     {
      "name": "assists",
      "label": "Assists",
-     "value": "175"
+     "value": "199"
     },
     {
      "name": "turnovers",
      "label": "Turnovers",
-     "value": "116"
+     "value": "144"
     },
     {
      "name": "fieldGoalsMade",
      "label": "Field Goals Made",
-     "value": "328"
+     "value": "392"
     },
     {
      "name": "fieldGoalsAttempted",
      "label": "Field Goals Attempted",
-     "value": "656"
+     "value": "824"
     },
     {
      "name": "freeThrowsMade",
      "label": "Free Throws Made",
-     "value": "117"
+     "value": "157"
     },
     {
      "name": "freeThrowsAttempted",
      "label": "Free Throws Attempted",
-     "value": "174"
+     "value": "230"
     },
     {
      "name": "threePointFieldGoalsMade",
      "label": "3-Point Field Goals Made",
-     "value": "73"
+     "value": "89"
     },
     {
      "name": "threePointFieldGoalsAttempted",
      "label": "3-Point Field Goals Attempted",
-     "value": "228"
+     "value": "286"
     },
     {
      "name": "threePointFieldGoalPct",
      "label": "3-Point Field Goal Percentage",
-     "value": "32.0"
+     "value": "31.1"
     },
     {
      "name": "avgTwoPointFieldGoalsMade",
      "label": "2-Point Field Goals Made per Game",
-     "value": "23.2"
+     "value": "21.6"
     },
     {
      "name": "avgTwoPointFieldGoalsAttempted",
      "label": "2-Point Field Goals Attempted per Game",
-     "value": "38.9"
+     "value": "38.4"
     }
    ]
   },
@@ -1033,32 +1033,32 @@
     {
      "name": "avgDefensiveRebounds",
      "label": "Defensive Rebounds Per Game",
-     "value": "25.3"
+     "value": "24.0"
     },
     {
      "name": "avgBlocks",
      "label": "Blocks Per Game",
-     "value": "1.1"
+     "value": "1.0"
     },
     {
      "name": "avgSteals",
      "label": "Steals Per Game",
-     "value": "7.3"
+     "value": "7.5"
     },
     {
      "name": "defensiveRebounds",
      "label": "Defensive Rebounds",
-     "value": "278"
+     "value": "336"
     },
     {
      "name": "steals",
      "label": "Steals",
-     "value": "80"
+     "value": "105"
     },
     {
      "name": "blocks",
      "label": "Blocks",
-     "value": "12"
+     "value": "14"
     }
    ]
   }
@@ -1211,13 +1211,6 @@
    "date": "2026-12-17T05:14:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/16/DSC05287__2_.JPG"
-  },
-  {
-   "title": "South Alabama basketball routed in Sun Belt opener at Arkansas State",
-   "url": "https://www.al.com/sports/2026/12/south-alabama-basketball-routed-in-sun-belt-opener-at-arkansas-state.html",
-   "date": "2026-12-17T04:25:52.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/HEVCG4AHOZDSPMWJ6VYL46FPMQ.jpg?auth=efaec43e42596fdc9fdb3357ed456bc875534293646b961509ddb5159b37fa0d&smart=true&height=1200"
   },
   {
    "title": "South Alabama Jaguars vs. Arkansas St Red Wolves: Game Highlights",

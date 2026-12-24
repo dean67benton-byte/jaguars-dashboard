@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-24T02:35:19.643Z",
+ "updatedAt": "2026-12-24T10:16:39.766Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1331,77 +1331,77 @@
     {
      "name": "completionPct",
      "label": "Completion Percentage",
-     "value": "58.5"
+     "value": "57.4"
     },
     {
      "name": "completions",
      "label": "Completions",
-     "value": "182"
+     "value": "201"
     },
     {
      "name": "interceptionPct",
      "label": "Interception Percentage",
-     "value": "1.90"
+     "value": "2.30"
     },
     {
      "name": "interceptions",
      "label": "Interceptions",
-     "value": "6"
+     "value": "8"
     },
     {
      "name": "longPassing",
      "label": "Longest Pass",
-     "value": "72"
+     "value": "76"
     },
     {
      "name": "netPassingYards",
      "label": "Net Passing Yards",
-     "value": "2,455"
+     "value": "2,718"
     },
     {
      "name": "netPassingYardsPerGame",
      "label": "Net Passing Yards Per Game",
-     "value": "204.6"
+     "value": "209.1"
     },
     {
      "name": "passingAttempts",
      "label": "Passing Attempts",
-     "value": "311"
+     "value": "350"
     },
     {
      "name": "passingTouchdownPct",
      "label": "Passing Touchdown %",
-     "value": "4.80"
+     "value": "4.60"
     },
     {
      "name": "passingTouchdowns",
      "label": "Passing Touchdowns",
-     "value": "15"
+     "value": "16"
     },
     {
      "name": "QBRating",
      "label": "Passer Rating",
-     "value": "137.0"
+     "value": "133.4"
     },
     {
      "name": "sacks",
      "label": "Total Sacks",
-     "value": "14"
+     "value": "19"
     },
     {
      "name": "sackYardsLost",
      "label": "Sack Yards Lost",
-     "value": "86"
+     "value": "115"
     },
     {
      "name": "yardsPerPassAttempt",
      "label": "Yards Per Pass Attempt",
-     "value": "7.9"
+     "value": "7.8"
     },
     {
      "name": "passingYards",
      "label": "Passing Yards",
-     "value": "2,455"
+     "value": "2,718"
     },
     {
      "name": "passingFumblesLost",
@@ -1411,42 +1411,42 @@
     {
      "name": "teamGamesPlayed",
      "label": "Team Games Played",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "yardsPerGame",
      "label": "Yards Per Game",
-     "value": "412.3"
+     "value": "407.3"
     },
     {
      "name": "totalPointsPerGame",
      "label": "Total Points Per Game",
-     "value": "31.6"
+     "value": "29.7"
     },
     {
      "name": "totalPoints",
      "label": "Total Points",
-     "value": "379"
+     "value": "386"
     },
     {
      "name": "totalTouchdowns",
      "label": "Total Touchdowns",
-     "value": "47"
+     "value": "48"
     },
     {
      "name": "passingYardsPerGame",
      "label": "Passing Yards Per Game",
-     "value": "204.6"
+     "value": "209.1"
     },
     {
      "name": "completionAttempts",
      "label": "Comp-Att",
-     "value": "182-311"
+     "value": "201-350"
     },
     {
      "name": "sacksYardsLost",
      "label": "Sacks-Yards Lost",
-     "value": "14-86"
+     "value": "19-115"
     }
    ]
   },
@@ -1456,17 +1456,17 @@
     {
      "name": "rushingAttempts",
      "label": "Rushing Attempts",
-     "value": "524"
+     "value": "550"
     },
     {
      "name": "rushingYards",
      "label": "Rushing Yards",
-     "value": "2,493"
+     "value": "2,577"
     },
     {
      "name": "yardsPerRushAttempt",
      "label": "Yards Per Rush Attempt",
-     "value": "4.8"
+     "value": "4.7"
     },
     {
      "name": "longRushing",
@@ -1486,7 +1486,7 @@
     {
      "name": "rushingYardsPerGame",
      "label": "Rushing Yards Per Game",
-     "value": "207.8"
+     "value": "198.2"
     },
     {
      "name": "rushingFumbles",
@@ -1501,37 +1501,37 @@
     {
      "name": "rushingFirstDowns",
      "label": "Rushing 1st downs",
-     "value": "127"
+     "value": "131"
     },
     {
      "name": "teamGamesPlayed",
      "label": "Team Games Played",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "totalYards",
      "label": "Total Yards",
-     "value": "4,948"
+     "value": "5,295"
     },
     {
      "name": "totalOffensivePlays",
      "label": "Total Offensive Plays",
-     "value": "849"
+     "value": "919"
     },
     {
      "name": "totalPointsPerGame",
      "label": "Total Points Per Game",
-     "value": "31.6"
+     "value": "29.7"
     },
     {
      "name": "totalPoints",
      "label": "Total Points",
-     "value": "379"
+     "value": "386"
     },
     {
      "name": "totalTouchdowns",
      "label": "Total Touchdowns",
-     "value": "47"
+     "value": "48"
     }
    ]
   },
@@ -1541,7 +1541,7 @@
     {
      "name": "receptions",
      "label": "Receptions",
-     "value": "182"
+     "value": "201"
     },
     {
      "name": "receivingTargets",
@@ -1551,22 +1551,22 @@
     {
      "name": "receivingYards",
      "label": "Receiving Yards",
-     "value": "2,455"
+     "value": "2,718"
     },
     {
      "name": "receivingYards",
      "label": "Receiving Yards",
-     "value": "2,455"
+     "value": "2,718"
     },
     {
      "name": "receivingTouchdowns",
      "label": "Receiving Touchdowns",
-     "value": "15"
+     "value": "16"
     },
     {
      "name": "longReception",
      "label": "Long Reception",
-     "value": "72"
+     "value": "76"
     },
     {
      "name": "receivingBigPlays",
@@ -1576,7 +1576,7 @@
     {
      "name": "receivingYardsPerGame",
      "label": "Receiving Yards Per Game",
-     "value": "204.6"
+     "value": "209.1"
     },
     {
      "name": "receivingFumbles",
@@ -1591,17 +1591,17 @@
     {
      "name": "receivingYardsAfterCatch",
      "label": "Receiving Yards After Catch",
-     "value": "1098"
+     "value": "1252"
     },
     {
      "name": "receivingFirstDowns",
      "label": "Receiving First Downs",
-     "value": "107"
+     "value": "115"
     },
     {
      "name": "teamGamesPlayed",
      "label": "Team Games Played",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "yardsPerReception",
@@ -1611,17 +1611,17 @@
     {
      "name": "totalPointsPerGame",
      "label": "Total Points Per Game",
-     "value": "31.6"
+     "value": "29.7"
     },
     {
      "name": "totalPoints",
      "label": "Total Points",
-     "value": "379"
+     "value": "386"
     },
     {
      "name": "totalTouchdowns",
      "label": "Total Touchdowns",
-     "value": "47"
+     "value": "48"
     }
    ]
   },
@@ -1631,67 +1631,67 @@
     {
      "name": "firstDowns",
      "label": "Total 1st downs",
-     "value": "253"
+     "value": "266"
     },
     {
      "name": "firstDownsRushing",
      "label": "Rushing 1st downs",
-     "value": "127"
+     "value": "131"
     },
     {
      "name": "firstDownsPassing",
      "label": "Passing 1st downs",
-     "value": "107"
+     "value": "115"
     },
     {
      "name": "firstDownsPenalty",
      "label": "1st downs by penalty",
-     "value": "18"
+     "value": "19"
     },
     {
      "name": "thirdDownConvs",
      "label": "Third Down Conversions",
-     "value": "68"
+     "value": "73"
     },
     {
      "name": "thirdDownAttempts",
      "label": "Third Down Attempts",
-     "value": "175"
+     "value": "191"
     },
     {
      "name": "thirdDownConvPct",
      "label": "3rd down %",
-     "value": "38.86"
+     "value": "38.22"
     },
     {
      "name": "fourthDownConvs",
      "label": "Fourth Down Conversions",
-     "value": "25"
+     "value": "26"
     },
     {
      "name": "fourthDownAttempts",
      "label": "First Downs Attempts",
-     "value": "37"
+     "value": "44"
     },
     {
      "name": "fourthDownConvPct",
      "label": "4th down %",
-     "value": "67.57"
+     "value": "59.09"
     },
     {
      "name": "totalPenalties",
      "label": "Total Penalties",
-     "value": "84"
+     "value": "87"
     },
     {
      "name": "totalPenaltyYards",
      "label": "Total Penalty Yards",
-     "value": "730"
+     "value": "755"
     },
     {
      "name": "possessionTimeSeconds",
      "label": "Possession Time Seconds",
-     "value": "22985"
+     "value": "24467"
     },
     {
      "name": "redzoneFieldGoalPct",
@@ -1716,17 +1716,17 @@
     {
      "name": "totalTakeaways",
      "label": "Total Takeaways",
-     "value": "14"
+     "value": "16"
     },
     {
      "name": "totalGiveaways",
      "label": "Total Giveaways",
-     "value": "9"
+     "value": "12"
     },
     {
      "name": "turnOverDifferential",
      "label": "Turnover Ratio",
-     "value": "5"
+     "value": "4"
     },
     {
      "name": "fumblesLost",
@@ -1736,17 +1736,17 @@
     {
      "name": "thirdDownEff",
      "label": "3rd down efficiency",
-     "value": "68-175"
+     "value": "73-191"
     },
     {
      "name": "fourthDownEff",
      "label": "4th down efficiency",
-     "value": "25-37"
+     "value": "26-44"
     },
     {
      "name": "totalPenaltiesYards",
      "label": "Total-Yards",
-     "value": "84-730"
+     "value": "87-755"
     }
    ]
   },
@@ -1756,17 +1756,17 @@
     {
      "name": "soloTackles",
      "label": "Solo Tackles",
-     "value": "369"
+     "value": "402"
     },
     {
      "name": "assistTackles",
      "label": "Assist Tackles",
-     "value": "402"
+     "value": "434"
     },
     {
      "name": "totalTackles",
      "label": "Total Tackles",
-     "value": "771"
+     "value": "836"
     },
     {
      "name": "sacks",
@@ -1781,12 +1781,12 @@
     {
      "name": "stuffs",
      "label": "Stuffs",
-     "value": "82"
+     "value": "90"
     },
     {
      "name": "passesDefended",
      "label": "Passes Defended",
-     "value": "32"
+     "value": "34"
     },
     {
      "name": "avgInterceptionYards",
@@ -1811,12 +1811,12 @@
     {
      "name": "tacklesForLoss",
      "label": "Tackles For Loss",
-     "value": "39"
+     "value": "72"
     },
     {
      "name": "teamGamesPlayed",
      "label": "Team Games Played",
-     "value": "12"
+     "value": "13"
     }
    ]
   },
@@ -1851,12 +1851,12 @@
     {
      "name": "fumbles",
      "label": "Fumbles",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "fumblesForced",
      "label": "Forced Fumbles",
-     "value": "4"
+     "value": "5"
     },
     {
      "name": "fumblesRecovered",
@@ -1871,12 +1871,12 @@
     {
      "name": "gamesPlayed",
      "label": "Games Played",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "fumblesAndLost",
      "label": "Fumbles-Lost",
-     "value": "12-0"
+     "value": "13-0"
     }
    ]
   },
@@ -1886,17 +1886,17 @@
     {
      "name": "kickReturns",
      "label": "Kick Returns",
-     "value": "24"
+     "value": "25"
     },
     {
      "name": "kickReturnYards",
      "label": "Kick Return Yards",
-     "value": "598"
+     "value": "616"
     },
     {
      "name": "yardsPerKickReturn",
      "label": "Yards Per Kick Return",
-     "value": "24.9"
+     "value": "24.6"
     },
     {
      "name": "longKickReturn",
@@ -1911,22 +1911,22 @@
     {
      "name": "puntReturns",
      "label": "Punt Returns",
-     "value": "5"
+     "value": "7"
     },
     {
      "name": "puntReturnYards",
      "label": "Punt Return Yards",
-     "value": "33"
+     "value": "54"
     },
     {
      "name": "yardsPerPuntReturn",
      "label": "Yards Per Punt Return",
-     "value": "6.6"
+     "value": "7.7"
     },
     {
      "name": "longPuntReturn",
      "label": "Long Punt Return",
-     "value": "14"
+     "value": "16"
     },
     {
      "name": "puntReturnTouchdowns",
@@ -1951,12 +1951,12 @@
     {
      "name": "teamGamesPlayed",
      "label": "Team Games Played",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "totalPuntReturnsYards",
      "label": "Punt: Total",
-     "value": "5-33"
+     "value": "7-54"
     }
    ]
   },
@@ -2011,17 +2011,17 @@
     {
      "name": "extraPointsMade",
      "label": "Extra Points Made",
-     "value": "42"
+     "value": "43"
     },
     {
      "name": "extraPointAttempts",
      "label": "Extra Point Attempts",
-     "value": "45"
+     "value": "46"
     },
     {
      "name": "extraPointPct",
      "label": "Extra Point Percentage",
-     "value": "93.3"
+     "value": "93.5"
     },
     {
      "name": "fieldGoalsMade1_19",
@@ -2051,22 +2051,22 @@
     {
      "name": "totalKickingPoints",
      "label": "Total Kicking Points",
-     "value": "93"
+     "value": "94"
     },
     {
      "name": "teamGamesPlayed",
      "label": "Team Games Played",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "touchbackPct",
      "label": "Touchback Percentage",
-     "value": "15"
+     "value": "17"
     },
     {
      "name": "avgKickoffReturnYards",
      "label": "Average Kickoff Return Yards",
-     "value": "19.763"
+     "value": "19.628"
     },
     {
      "name": "kickoffReturnYards",
@@ -2096,27 +2096,27 @@
     {
      "name": "punts",
      "label": "Punts",
-     "value": "44"
+     "value": "47"
     },
     {
      "name": "puntYards",
      "label": "Punt Yards",
-     "value": "1,696"
+     "value": "1,836"
     },
     {
      "name": "longPunt",
      "label": "Long Punt",
-     "value": "53"
+     "value": "64"
     },
     {
      "name": "grossAvgPuntYards",
      "label": "Gross Average Punt Yards",
-     "value": "38.5"
+     "value": "39.1"
     },
     {
      "name": "netAvgPuntYards",
      "label": "Net Average Punt Yards",
-     "value": "38.5"
+     "value": "39.1"
     },
     {
      "name": "puntsBlocked",
@@ -2126,12 +2126,12 @@
     {
      "name": "puntsInside20",
      "label": "Punts Inside 20",
-     "value": "18"
+     "value": "19"
     },
     {
      "name": "touchbacks",
      "label": "Touchbacks",
-     "value": "1"
+     "value": "2"
     },
     {
      "name": "fairCatches",
@@ -2156,12 +2156,12 @@
     {
      "name": "teamGamesPlayed",
      "label": "Team Games Played",
-     "value": "12"
+     "value": "13"
     },
     {
      "name": "totalPuntsYards",
      "label": "Punt: Total Yards",
-     "value": "44-1,696"
+     "value": "47-1,836"
     }
    ]
   },
@@ -2176,7 +2176,7 @@
     {
      "name": "receivingTouchdowns",
      "label": "Receiving Touchdowns",
-     "value": "15"
+     "value": "16"
     },
     {
      "name": "returnTouchdowns",
@@ -2186,7 +2186,7 @@
     {
      "name": "totalTouchdowns",
      "label": "Total Touchdowns",
-     "value": "46"
+     "value": "47"
     },
     {
      "name": "fieldGoals",
@@ -2196,7 +2196,7 @@
     {
      "name": "kickExtraPoints",
      "label": "Kick Extra Points",
-     "value": "42"
+     "value": "43"
     },
     {
      "name": "totalTwoPointConvs",
@@ -2206,12 +2206,12 @@
     {
      "name": "totalPoints",
      "label": "Total Points",
-     "value": "379"
+     "value": "386"
     },
     {
      "name": "totalPointsPerGame",
      "label": "Total Points Per Game",
-     "value": "31.6"
+     "value": "29.7"
     }
    ]
   }
@@ -2317,14 +2317,14 @@
   {
    "title": "Who are the top players from every bowl game?",
    "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-   "date": "2026-12-23T23:43:42Z",
+   "date": "2026-12-24T03:00:27Z",
    "source": "ESPN",
-   "image": "https://a.espncdn.com/photo/2026/1223/r1763758_1200x675_16-9.jpg"
+   "image": "https://a.espncdn.com/photo/2026/1224/r1763797_1296x729_16-9.jpg"
   },
   {
    "title": "2026 CFP, bowl game picks: We predicted the score of every game",
    "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "date": "2026-12-23T22:30:36Z",
+   "date": "2026-12-24T01:36:31Z",
    "source": "ESPN",
    "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
   },
@@ -2362,13 +2362,6 @@
    "date": "2026-12-17T04:23:32Z",
    "source": "ESPN",
    "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401932016.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "title": "South Alabama thumped in San Juan Bowl by Fresno State",
-   "url": "https://www.al.com/sports/2026/12/south-alabama-thumped-in-san-juan-bowl-by-fresno-state.html",
-   "date": "2026-12-17T04:06:36.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/Q355KLHROZEQRDQO7LIWZ3YVFI.jpg?auth=a65c0fa71d548d4c75abc10131d6d96376a6c81283f19f4f964e01a8f070a994&smart=true&height=1200"
   },
   {
    "title": "South Alabama Jaguars vs. Fresno State Bulldogs: Full Highlights",

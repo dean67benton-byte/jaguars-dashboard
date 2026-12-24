@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T10:52:32.214Z",
+ "updatedAt": "2026-12-24T10:16:47.100Z",
  "football": {
   "season": "2026",
   "lastSeason": "2025",
@@ -127,7 +127,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154342.png",
     "from": "South Carolina",
     "level": "P4",
-    "games": 9,
+    "games": 10,
     "stats": {
      "season": [],
      "last": []
@@ -155,20 +155,20 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5220224.png",
     "from": "ULM",
     "level": "G5",
-    "games": 11,
+    "games": 12,
     "stats": {
      "season": [
       {
        "label": "TOT",
-       "value": "50"
+       "value": "65"
       },
       {
        "label": "SOLO",
-       "value": "18"
+       "value": "26"
       },
       {
        "label": "AST",
-       "value": "32"
+       "value": "39"
       },
       {
        "label": "SACK",
@@ -234,7 +234,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5258469.png",
     "from": "Colorado State",
     "level": "G5",
-    "games": 8,
+    "games": 9,
     "stats": {
      "season": [
       {
@@ -311,20 +311,20 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5151609.png",
     "from": "Nicholls",
     "level": "FCS",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "REC",
-       "value": "7"
+       "value": "8"
       },
       {
        "label": "YDS",
-       "value": "81"
+       "value": "94"
       },
       {
        "label": "AVG",
-       "value": "11.6"
+       "value": "11.8"
       },
       {
        "label": "TD",
@@ -413,12 +413,12 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084222.png",
     "from": "McNeese",
     "level": "FCS",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "TOT",
-       "value": "40"
+       "value": "42"
       },
       {
        "label": "SOLO",
@@ -426,7 +426,7 @@
       },
       {
        "label": "AST",
-       "value": "22"
+       "value": "24"
       },
       {
        "label": "SACK",
@@ -434,7 +434,7 @@
       },
       {
        "label": "FF",
-       "value": "1"
+       "value": "2"
       }
      ],
      "last": [
@@ -453,20 +453,20 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5087083.png",
     "from": "Holy Cross",
     "level": "FCS",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "TOT",
-       "value": "18"
+       "value": "20"
       },
       {
        "label": "SOLO",
-       "value": "5"
+       "value": "6"
       },
       {
        "label": "AST",
-       "value": "13"
+       "value": "14"
       },
       {
        "label": "SACK",
@@ -547,7 +547,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5227211.png",
     "from": "Garden City CC",
     "level": "JUCO",
-    "games": 10,
+    "games": 11,
     "stats": {
      "season": [
       {
@@ -593,20 +593,20 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5395309.png",
     "from": "Holmes CC",
     "level": "JUCO",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "TOT",
-       "value": "28"
+       "value": "33"
       },
       {
        "label": "SOLO",
-       "value": "21"
+       "value": "24"
       },
       {
        "label": "AST",
-       "value": "7"
+       "value": "9"
       },
       {
        "label": "FR",
@@ -628,28 +628,28 @@
     "pos": "QB",
     "cls": "SR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4869553.png",
-    "games": 6,
+    "games": 7,
     "stats": {
      "season": [
       {
        "label": "CMP",
-       "value": "100"
+       "value": "119"
       },
       {
        "label": "ATT",
-       "value": "155"
+       "value": "193"
       },
       {
        "label": "CMP%",
-       "value": "64.5"
+       "value": "61.7"
       },
       {
        "label": "YDS",
-       "value": "1,260"
+       "value": "1,523"
       },
       {
        "label": "AVG",
-       "value": "8.1"
+       "value": "7.9"
       }
      ],
      "last": [
@@ -682,28 +682,28 @@
     "pos": "WR",
     "cls": "SR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5075529.png",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "REC",
-       "value": "35"
+       "value": "40"
       },
       {
        "label": "YDS",
-       "value": "662"
+       "value": "786"
       },
       {
        "label": "AVG",
-       "value": "18.9"
+       "value": "19.6"
       },
       {
        "label": "TD",
-       "value": "8"
+       "value": "9"
       },
       {
        "label": "LNG",
-       "value": "69"
+       "value": "76"
       }
      ],
      "last": [
@@ -736,20 +736,20 @@
     "pos": "TE",
     "cls": "SR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5220195.png",
-    "games": 11,
+    "games": 12,
     "stats": {
      "season": [
       {
        "label": "REC",
-       "value": "15"
+       "value": "17"
       },
       {
        "label": "YDS",
-       "value": "144"
+       "value": "153"
       },
       {
        "label": "AVG",
-       "value": "9.6"
+       "value": "9.0"
       },
       {
        "label": "TD",
@@ -802,20 +802,20 @@
     "pos": "WR",
     "cls": "SR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5156183.png",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "REC",
-       "value": "43"
+       "value": "45"
       },
       {
        "label": "YDS",
-       "value": "660"
+       "value": "677"
       },
       {
        "label": "AVG",
-       "value": "15.3"
+       "value": "15.0"
       },
       {
        "label": "TD",
@@ -880,20 +880,20 @@
     "pos": "RB",
     "cls": "JR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5295070.png",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "CAR",
-       "value": "135"
+       "value": "141"
       },
       {
        "label": "YDS",
-       "value": "673"
+       "value": "692"
       },
       {
        "label": "AVG",
-       "value": "5.0"
+       "value": "4.9"
       },
       {
        "label": "TD",
@@ -980,7 +980,7 @@
     "pos": "DL",
     "cls": "JR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146853.png",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
@@ -1009,20 +1009,20 @@
     "pos": "CB",
     "cls": "JR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5192954.png",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "TOT",
-       "value": "27"
+       "value": "29"
       },
       {
        "label": "SOLO",
-       "value": "12"
+       "value": "13"
       },
       {
        "label": "AST",
-       "value": "15"
+       "value": "16"
       },
       {
        "label": "SACK",
@@ -1088,20 +1088,20 @@
     "pos": "S",
     "cls": "SR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084551.png",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "TOT",
-       "value": "53"
+       "value": "59"
       },
       {
        "label": "SOLO",
-       "value": "25"
+       "value": "29"
       },
       {
        "label": "AST",
-       "value": "28"
+       "value": "30"
       },
       {
        "label": "INT",
@@ -1229,28 +1229,28 @@
     "pos": "P",
     "cls": "SR",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5160230.png",
-    "games": 12,
+    "games": 13,
     "stats": {
      "season": [
       {
        "label": "PUNTS",
-       "value": "44"
+       "value": "47"
       },
       {
        "label": "AVG",
-       "value": "38.5"
+       "value": "39.1"
       },
       {
        "label": "LNG",
-       "value": "53"
+       "value": "64"
       },
       {
        "label": "YDS",
-       "value": "1,696"
+       "value": "1,836"
       },
       {
        "label": "TB",
-       "value": "1"
+       "value": "2"
       }
      ],
      "last": [
@@ -1359,29 +1359,29 @@
     "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5250439.png",
     "from": "Southwestern (Texas)",
     "level": "D3",
-    "games": 3,
+    "games": 4,
     "starts": 0,
     "stats": {
      "season": [
       {
        "label": "PTS",
-       "value": "3.3"
+       "value": "2.5"
       },
       {
        "label": "REB",
-       "value": "0.7"
+       "value": "0.5"
       },
       {
        "label": "AST",
-       "value": "1.0"
+       "value": "0.8"
       },
       {
        "label": "MIN",
-       "value": "5.7"
+       "value": "5.3"
       },
       {
        "label": "GP",
-       "value": "3"
+       "value": "4"
       }
      ],
      "last": []
@@ -1395,29 +1395,29 @@
     "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5316281.png",
     "from": "Southern Arkansas",
     "level": "D2",
-    "games": 11,
+    "games": 14,
     "starts": 0,
     "stats": {
      "season": [
       {
        "label": "PTS",
-       "value": "6.3"
+       "value": "6.4"
       },
       {
        "label": "REB",
-       "value": "3.9"
+       "value": "3.2"
       },
       {
        "label": "AST",
-       "value": "1.0"
+       "value": "0.9"
       },
       {
        "label": "MIN",
-       "value": "16.4"
+       "value": "17.0"
       },
       {
        "label": "GP",
-       "value": "11"
+       "value": "14"
       }
      ],
      "last": [
@@ -1448,29 +1448,29 @@
     "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5461606.png",
     "from": "Northwestern College (Iowa)",
     "level": "NAIA",
-    "games": 11,
-    "starts": 11,
+    "games": 14,
+    "starts": 14,
     "stats": {
      "season": [
       {
        "label": "PTS",
-       "value": "20.9"
+       "value": "19.3"
       },
       {
        "label": "REB",
-       "value": "2.6"
+       "value": "3.1"
       },
       {
        "label": "AST",
-       "value": "3.0"
+       "value": "2.7"
       },
       {
        "label": "MIN",
-       "value": "35.9"
+       "value": "35.7"
       },
       {
        "label": "GP",
-       "value": "11"
+       "value": "14"
       }
      ],
      "last": []
@@ -1573,29 +1573,29 @@
     "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5461607.png",
     "from": "Ratiopharm Ulm (Germany)",
     "level": "Intl",
-    "games": 11,
+    "games": 14,
     "starts": 1,
     "stats": {
      "season": [
       {
        "label": "PTS",
-       "value": "2.0"
+       "value": "2.4"
       },
       {
        "label": "REB",
-       "value": "3.0"
+       "value": "2.7"
       },
       {
        "label": "AST",
-       "value": "1.5"
+       "value": "1.4"
       },
       {
        "label": "MIN",
-       "value": "20.5"
+       "value": "20.6"
       },
       {
        "label": "GP",
-       "value": "11"
+       "value": "14"
       }
      ],
      "last": []
@@ -1623,29 +1623,29 @@
     "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5461609.png",
     "from": "Starwings Basel (Switzerland)",
     "level": "Intl",
-    "games": 11,
-    "starts": 11,
+    "games": 14,
+    "starts": 14,
     "stats": {
      "season": [
       {
        "label": "PTS",
-       "value": "6.2"
+       "value": "5.3"
       },
       {
        "label": "REB",
-       "value": "4.9"
+       "value": "4.4"
       },
       {
        "label": "AST",
-       "value": "3.5"
+       "value": "3.0"
       },
       {
        "label": "MIN",
-       "value": "25.2"
+       "value": "24.0"
       },
       {
        "label": "GP",
-       "value": "11"
+       "value": "14"
       }
      ],
      "last": []
@@ -1659,29 +1659,29 @@
     "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5461612.png",
     "from": "Enisey Krasnoyarsk (Russia)",
     "level": "Intl",
-    "games": 4,
+    "games": 5,
     "starts": 0,
     "stats": {
      "season": [
       {
        "label": "PTS",
-       "value": "3.3"
+       "value": "2.6"
       },
       {
        "label": "REB",
-       "value": "1.0"
+       "value": "0.8"
       },
       {
        "label": "AST",
-       "value": "0.3"
+       "value": "0.2"
       },
       {
        "label": "MIN",
-       "value": "5.5"
+       "value": "5.2"
       },
       {
        "label": "GP",
-       "value": "4"
+       "value": "5"
       }
      ],
      "last": []
@@ -1695,17 +1695,17 @@
     "pos": "F",
     "cls": "SR",
     "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313205.png",
-    "games": 10,
-    "starts": 7,
+    "games": 13,
+    "starts": 10,
     "stats": {
      "season": [
       {
        "label": "PTS",
-       "value": "9.1"
+       "value": "9.5"
       },
       {
        "label": "REB",
-       "value": "5.0"
+       "value": "5.1"
       },
       {
        "label": "AST",
@@ -1713,11 +1713,11 @@
       },
       {
        "label": "MIN",
-       "value": "24.5"
+       "value": "25.5"
       },
       {
        "label": "GP",
-       "value": "10"
+       "value": "13"
       }
      ],
      "last": [
