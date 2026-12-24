@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-24T10:16:39.766Z",
+ "updatedAt": "2026-12-24T22:50:35.286Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1156,6 +1156,13 @@
   }
  ],
  "news": [
+  {
+   "title": "South Alabama basketball set to add former NAIA star to roster in January",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-basketball-set-to-add-former-naia-star-to-roster.html",
+   "date": "2026-12-24T22:23:09.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/MZEAGU7VWNATVIOE2ZSILPPMZQ.jpg?auth=67da5abc8943a69a6d1d115f87694299b0e07038254887c9608c94d703248be8&smart=true&height=1200"
+  },
   {
    "title": "South Alabama basketball suffers 2nd straight blowout loss vs. ODU",
    "url": "https://www.al.com/sports/2026/12/south-alabama-basketball-suffers-2nd-straight-blowout-loss-vs-odu.html",
