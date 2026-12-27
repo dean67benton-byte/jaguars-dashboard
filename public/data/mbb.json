@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-27T00:43:12.636Z",
+ "updatedAt": "2026-12-27T14:31:30.830Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1157,18 +1157,18 @@
  ],
  "news": [
   {
+   "title": "Jags Host Mobile in Non-Conference Finale",
+   "url": "https://usajaguars.com/news/2026/12/27/mens-basketball-jags-host-mobile-in-non-conference-finale.aspx",
+   "date": "2026-12-27T13:05:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/27/IMG_1672.jpg"
+  },
+  {
    "title": "South Alabama basketball set to add former NAIA star to roster in January",
    "url": "https://www.al.com/sports/2026/12/south-alabama-basketball-set-to-add-former-naia-star-to-roster.html",
    "date": "2026-12-24T22:23:09.000Z",
    "source": "AL.com",
    "image": "https://www.al.com/resizer/v2/MZEAGU7VWNATVIOE2ZSILPPMZQ.jpg?auth=67da5abc8943a69a6d1d115f87694299b0e07038254887c9608c94d703248be8&smart=true&height=1200"
-  },
-  {
-   "title": "South Alabama basketball suffers 2nd straight blowout loss vs. ODU",
-   "url": "https://www.al.com/sports/2026/12/south-alabama-basketball-suffers-2nd-straight-blowout-loss-vs-odu.html",
-   "date": "2026-12-20T05:54:32.000Z",
-   "source": "AL.com",
-   "image": "https://www.al.com/resizer/v2/FIEDLA6MCRC5BIY2G2EZ46UTSY.jpg?auth=f0977911d9471cbb893da5e2726c2e24c78a0f66b06736382c9efb952d68623a&smart=true&height=1200"
   },
   {
    "title": "Men's Basketball Drops Conference Home Opener to Old Dominion, 84-56",
@@ -1288,13 +1288,6 @@
    "date": "2026-11-26T14:10:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/26/FAMUA_105.jpg"
-  },
-  {
-   "title": "South Alabama Rolls Past Florida A&M for Fourth Straight Home Win",
-   "url": "https://usajaguars.com/news/2026/11/24/mens-basketball-south-alabama-rolls-past-florida-am-for-fourth-straight-home-win.aspx",
-   "date": "2026-11-25T04:44:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/24/DSC07163.jpg"
   }
  ],
  "nextOpponent": {

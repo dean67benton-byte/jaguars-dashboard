@@ -2,6 +2,251 @@
  "football": {
   "weeks": [
    {
+    "id": "2026-12-27",
+    "postedAt": "2026-12-27T14:31:38.951Z",
+    "source": "formula",
+    "rows": [
+     {
+      "rank": 1,
+      "formulaRank": 1,
+      "teamId": "290",
+      "team": "Georgia Southern",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+      "record": "10-4",
+      "conf": "8-1",
+      "last": {
+       "result": "W",
+       "score": "21-13",
+       "opp": "Toledo",
+       "at": "vs",
+       "date": "2026-12-22T22:00Z"
+      },
+      "score": 0.731
+     },
+     {
+      "rank": 2,
+      "formulaRank": 2,
+      "teamId": "256",
+      "team": "James Madison",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+      "record": "10-3",
+      "conf": "6-2",
+      "last": {
+       "result": "W",
+       "score": "31-17",
+       "opp": "Pitt",
+       "at": "vs",
+       "date": "2026-12-26T19:00Z"
+      },
+      "score": 0.698
+     },
+     {
+      "rank": 3,
+      "formulaRank": 3,
+      "teamId": "309",
+      "team": "Louisiana",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+      "record": "10-3",
+      "conf": "6-2",
+      "last": {
+       "result": "W",
+       "score": "31-25",
+       "opp": "Jax State",
+       "at": "vs",
+       "date": "2026-12-23T19:00Z"
+      },
+      "score": 0.679
+     },
+     {
+      "rank": 4,
+      "formulaRank": 4,
+      "teamId": "2348",
+      "team": "Louisiana Tech",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+      "record": "9-4",
+      "conf": "7-2",
+      "last": {
+       "result": "L",
+       "score": "17-41",
+       "opp": "GA Southern",
+       "at": "at",
+       "date": "2026-12-05T00:00Z"
+      },
+      "score": 0.627
+     },
+     {
+      "rank": 5,
+      "formulaRank": 5,
+      "teamId": "2026",
+      "team": "App State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+      "record": "8-5",
+      "conf": "4-4",
+      "last": {
+       "result": "W",
+       "score": "45-10",
+       "opp": "MTSU",
+       "at": "vs",
+       "date": "2026-12-21T16:00Z"
+      },
+      "score": 0.556
+     },
+     {
+      "rank": 6,
+      "formulaRank": 6,
+      "teamId": "276",
+      "team": "Marshall",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+      "record": "8-5",
+      "conf": "4-4",
+      "last": {
+       "result": "W",
+       "score": "41-24",
+       "opp": "C Michigan",
+       "at": "vs",
+       "date": "2026-12-26T22:30Z"
+      },
+      "score": 0.545
+     },
+     {
+      "rank": 7,
+      "formulaRank": 7,
+      "teamId": "6",
+      "team": "South Alabama",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+      "record": "7-6",
+      "conf": "5-3",
+      "last": {
+       "result": "L",
+       "score": "7-38",
+       "opp": "Fresno St",
+       "at": "vs",
+       "date": "2026-12-17T00:30Z"
+      },
+      "score": 0.528
+     },
+     {
+      "rank": 8,
+      "formulaRank": 8,
+      "teamId": "2247",
+      "team": "Georgia State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+      "record": "5-7",
+      "conf": "2-6",
+      "last": {
+       "result": "L",
+       "score": "38-40",
+       "opp": "Louisiana",
+       "at": "vs",
+       "date": "2026-11-28T19:00Z"
+      },
+      "score": 0.424
+     },
+     {
+      "rank": 9,
+      "formulaRank": 9,
+      "teamId": "2032",
+      "team": "Arkansas State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+      "record": "5-7",
+      "conf": "3-5",
+      "last": {
+       "result": "W",
+       "score": "21-7",
+       "opp": "Troy",
+       "at": "vs",
+       "date": "2026-11-28T20:00Z"
+      },
+      "score": 0.42
+     },
+     {
+      "rank": 10,
+      "formulaRank": 10,
+      "teamId": "324",
+      "team": "Coastal Carolina",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+      "record": "4-8",
+      "conf": "3-5",
+      "last": {
+       "result": "L",
+       "score": "10-66",
+       "opp": "James Madison",
+       "at": "at",
+       "date": "2026-11-28T19:00Z"
+      },
+      "score": 0.39
+     },
+     {
+      "rank": 11,
+      "formulaRank": 11,
+      "teamId": "2572",
+      "team": "Southern Miss",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+      "record": "4-8",
+      "conf": "3-5",
+      "last": {
+       "result": "W",
+       "score": "27-10",
+       "opp": "Old Dominion",
+       "at": "at",
+       "date": "2026-11-28T18:00Z"
+      },
+      "score": 0.38
+     },
+     {
+      "rank": 12,
+      "formulaRank": 12,
+      "teamId": "2653",
+      "team": "Troy",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+      "record": "4-8",
+      "conf": "2-6",
+      "last": {
+       "result": "L",
+       "score": "7-21",
+       "opp": "Arkansas St",
+       "at": "at",
+       "date": "2026-11-28T20:00Z"
+      },
+      "score": 0.337
+     },
+     {
+      "rank": 13,
+      "formulaRank": 13,
+      "teamId": "295",
+      "team": "Old Dominion",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+      "record": "3-9",
+      "conf": "2-6",
+      "last": {
+       "result": "L",
+       "score": "10-27",
+       "opp": "Southern Miss",
+       "at": "vs",
+       "date": "2026-11-28T18:00Z"
+      },
+      "score": 0.328
+     },
+     {
+      "rank": 14,
+      "formulaRank": 14,
+      "teamId": "2433",
+      "team": "UL Monroe",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+      "record": "2-10",
+      "conf": "2-6",
+      "last": {
+       "result": "L",
+       "score": "17-27",
+       "opp": "Marshall",
+       "at": "vs",
+       "date": "2026-11-28T18:00Z"
+      },
+      "score": 0.276
+     }
+    ]
+   },
+   {
     "id": "2026-12-20",
     "postedAt": "2026-12-20T13:16:39.467Z",
     "source": "formula",
@@ -2278,9 +2523,254 @@
    }
   ]
  },
- "updatedAt": "2026-12-20T13:16:39.467Z",
+ "updatedAt": "2026-12-27T14:31:38.951Z",
  "mbb": {
   "weeks": [
+   {
+    "id": "2026-12-27",
+    "postedAt": "2026-12-27T14:31:38.951Z",
+    "source": "formula",
+    "rows": [
+     {
+      "rank": 1,
+      "formulaRank": 1,
+      "teamId": "2032",
+      "team": "Arkansas State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+      "record": "12-3",
+      "conf": "2-0",
+      "last": {
+       "result": "W",
+       "score": "101-50",
+       "opp": "Crowley Ridge",
+       "at": "vs",
+       "date": "2026-12-23T01:30Z"
+      },
+      "score": 0.792
+     },
+     {
+      "rank": 2,
+      "formulaRank": 2,
+      "teamId": "256",
+      "team": "James Madison",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+      "record": "10-4",
+      "conf": "2-0",
+      "last": {
+       "result": "W",
+       "score": "70-57",
+       "opp": "Coppin St",
+       "at": "vs",
+       "date": "2026-12-22T20:00Z"
+      },
+      "score": 0.735
+     },
+     {
+      "rank": 3,
+      "formulaRank": 3,
+      "teamId": "2026",
+      "team": "App State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+      "record": "9-5",
+      "conf": "1-0",
+      "last": {
+       "result": "L",
+       "score": "62-68",
+       "opp": "Grambling",
+       "at": "at",
+       "date": "2026-12-21T19:00Z"
+      },
+      "score": 0.685
+     },
+     {
+      "rank": 4,
+      "formulaRank": 4,
+      "teamId": "324",
+      "team": "Coastal Carolina",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+      "record": "8-7",
+      "conf": "2-0",
+      "last": {
+       "result": "L",
+       "score": "80-88",
+       "opp": "William & Mary",
+       "at": "at",
+       "date": "2026-12-22T17:00Z"
+      },
+      "score": 0.625
+     },
+     {
+      "rank": 5,
+      "formulaRank": 5,
+      "teamId": "295",
+      "team": "Old Dominion",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+      "record": "10-4",
+      "conf": "1-1",
+      "last": {
+       "result": "W",
+       "score": "78-66",
+       "opp": "Apprentice",
+       "at": "vs",
+       "date": "2026-12-22T18:00Z"
+      },
+      "score": 0.617
+     },
+     {
+      "rank": 6,
+      "formulaRank": 6,
+      "teamId": "2348",
+      "team": "Louisiana Tech",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+      "record": "10-5",
+      "conf": "1-1",
+      "last": {
+       "result": "W",
+       "score": "65-52",
+       "opp": "Jackson St",
+       "at": "vs",
+       "date": "2026-12-22T20:00Z"
+      },
+      "score": 0.584
+     },
+     {
+      "rank": 7,
+      "formulaRank": 7,
+      "teamId": "276",
+      "team": "Marshall",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+      "record": "8-6",
+      "conf": "1-1",
+      "last": {
+       "result": "W",
+       "score": "105-60",
+       "opp": "WVU Tech",
+       "at": "vs",
+       "date": "2026-12-24T00:00Z"
+      },
+      "score": 0.573
+     },
+     {
+      "rank": 8,
+      "formulaRank": 8,
+      "teamId": "2247",
+      "team": "Georgia State",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+      "record": "6-9",
+      "conf": "1-1",
+      "last": {
+       "result": "W",
+       "score": "94-62",
+       "opp": "Coastal GA",
+       "at": "vs",
+       "date": "2026-12-22T18:00Z"
+      },
+      "score": 0.487
+     },
+     {
+      "rank": 9,
+      "formulaRank": 9,
+      "teamId": "309",
+      "team": "Louisiana",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+      "record": "4-9-1",
+      "conf": "1-1",
+      "last": {
+       "result": "L",
+       "score": "66-83",
+       "opp": "LSU",
+       "at": "at",
+       "date": "2026-12-22T23:00Z"
+      },
+      "score": 0.414
+     },
+     {
+      "rank": 10,
+      "formulaRank": 10,
+      "teamId": "6",
+      "team": "South Alabama",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+      "record": "7-7",
+      "conf": "0-2",
+      "last": {
+       "result": "L",
+       "score": "56-84",
+       "opp": "Old Dominion",
+       "at": "vs",
+       "date": "2026-12-19T22:30Z"
+      },
+      "score": 0.373
+     },
+     {
+      "rank": 11,
+      "formulaRank": 11,
+      "teamId": "2653",
+      "team": "Troy",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+      "record": "6-8",
+      "conf": "0-2",
+      "last": {
+       "result": "W",
+       "score": "81-67",
+       "opp": "William Carey",
+       "at": "vs",
+       "date": "2026-12-21T18:00Z"
+      },
+      "score": 0.358
+     },
+     {
+      "rank": 12,
+      "formulaRank": 12,
+      "teamId": "2433",
+      "team": "UL Monroe",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+      "record": "3-11",
+      "conf": "1-1",
+      "last": {
+       "result": "W",
+       "score": "58-56",
+       "opp": "Louisiana",
+       "at": "at",
+       "date": "2026-12-17T01:00Z"
+      },
+      "score": 0.338
+     },
+     {
+      "rank": 13,
+      "formulaRank": 13,
+      "teamId": "2572",
+      "team": "Southern Miss",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+      "record": "6-9",
+      "conf": "0-1",
+      "last": {
+       "result": "L",
+       "score": "56-85",
+       "opp": "Ole Miss",
+       "at": "vs",
+       "date": "2026-12-22T21:00Z"
+      },
+      "score": 0.33
+     },
+     {
+      "rank": 14,
+      "formulaRank": 14,
+      "teamId": "290",
+      "team": "Georgia Southern",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+      "record": "5-10",
+      "conf": "0-2",
+      "last": {
+       "result": "L",
+       "score": "69-93",
+       "opp": "Arkansas St",
+       "at": "at",
+       "date": "2026-12-19T20:00Z"
+      },
+      "score": 0.297
+     }
+    ]
+   },
    {
     "id": "2026-12-20",
     "postedAt": "2026-12-20T13:16:39.467Z",
