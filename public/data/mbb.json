@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-27T14:31:30.830Z",
+ "updatedAt": "2026-12-28T06:21:35.247Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -347,7 +347,7 @@
   },
   {
    "id": "401930569",
-   "date": "2026-12-29T01:00Z",
+   "date": "2026-12-29T00:00Z",
    "timeTbd": false,
    "opponent": {
     "id": "2920",
@@ -362,7 +362,7 @@
    "city": "Mobile, AL",
    "tv": "ESPN+",
    "status": "pre",
-   "statusDetail": "12/28 - 8:00 PM EST"
+   "statusDetail": "12/28 - 7:00 PM EST"
   },
   {
    "id": "401911962",
