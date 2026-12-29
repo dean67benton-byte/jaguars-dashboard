@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-28T17:44:47.724Z",
+ "updatedAt": "2026-12-29T01:51:30.885Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -8,7 +8,7 @@
   "short": "South Alabama",
   "abbr": "USA",
   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-  "record": "7-7",
+  "record": "8-7",
   "standingSummary": "12th in Sun Belt"
  },
  "events": [
@@ -361,8 +361,11 @@
    "venue": "Mitchell Center",
    "city": "Mobile, AL",
    "tv": "ESPN+",
-   "status": "pre",
-   "statusDetail": "12/28 - 7:00 PM EST"
+   "status": "post",
+   "statusDetail": "Final",
+   "usScore": 100,
+   "oppScore": 51,
+   "result": "W"
   },
   {
    "id": "401911962",
@@ -1084,7 +1087,7 @@
      "teamId": "256",
      "team": "James Madison",
      "conf": "2-0",
-     "overall": "10-4"
+     "overall": "11-4"
     },
     {
      "teamId": "324",
@@ -1096,7 +1099,7 @@
      "teamId": "295",
      "team": "Old Dominion",
      "conf": "1-1",
-     "overall": "10-4"
+     "overall": "11-4"
     },
     {
      "teamId": "2348",
@@ -1132,7 +1135,7 @@
      "teamId": "6",
      "team": "South Alabama",
      "conf": "0-2",
-     "overall": "7-7"
+     "overall": "8-7"
     },
     {
      "teamId": "2653",
@@ -1292,10 +1295,12 @@
  ],
  "nextOpponent": {
   "team": {
-   "id": "2920",
-   "name": "Mobile Rams",
-   "short": "Mobile",
-   "abbr": "MOBL"
+   "id": "276",
+   "name": "Marshall Thundering Herd",
+   "short": "Marshall",
+   "abbr": "MRSH",
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+   "record": "8-6"
   },
   "stats": [
    {
@@ -1304,22 +1309,22 @@
      {
       "name": "avgRebounds",
       "label": "Rebounds Per Game",
-      "value": "33.0"
+      "value": "41.6"
      },
      {
       "name": "assistTurnoverRatio",
       "label": "Assist To Turnover Ratio",
-      "value": "0.8"
+      "value": "1.0"
      },
      {
       "name": "avgFouls",
       "label": "Fouls Per Game",
-      "value": "19.0"
+      "value": "19.4"
      },
      {
       "name": "gamesPlayed",
       "label": "Games Played",
-      "value": "1"
+      "value": "14"
      },
      {
       "name": "gamesStarted",
@@ -1329,7 +1334,7 @@
      {
       "name": "minutes",
       "label": "Minutes",
-      "value": "200"
+      "value": "2800"
      },
      {
       "name": "avgMinutes",
@@ -1339,12 +1344,12 @@
      {
       "name": "totalRebounds",
       "label": "Rebounds",
-      "value": "33"
+      "value": "583"
      },
      {
       "name": "rebounds",
       "label": "Rebounds",
-      "value": "33"
+      "value": "583"
      }
     ]
    },
@@ -1354,52 +1359,52 @@
      {
       "name": "freeThrowPct",
       "label": "Free Throw Percentage",
-      "value": "85.7"
+      "value": "74.1"
      },
      {
       "name": "avgFieldGoalsMade",
       "label": "Average Field Goals Made",
-      "value": "17.0"
+      "value": "28.9"
      },
      {
       "name": "avgFieldGoalsAttempted",
       "label": "Average Field Goals Attempted",
-      "value": "61.0"
+      "value": "62.0"
      },
      {
       "name": "avgThreePointFieldGoalsMade",
       "label": "Average 3-Point Field Goals Made",
-      "value": "12.0"
+      "value": "8.2"
      },
      {
       "name": "avgThreePointFieldGoalsAttempted",
       "label": "Average 3-Point Field Goals Attempted",
-      "value": "44.0"
+      "value": "24.2"
      },
      {
       "name": "avgFreeThrowsMade",
       "label": "Average Free Throws Made",
-      "value": "6.0"
+      "value": "15.5"
      },
      {
       "name": "avgFreeThrowsAttempted",
       "label": "Average Free Throws Attempted",
-      "value": "7.0"
+      "value": "20.9"
      },
      {
       "name": "avgPoints",
       "label": "Points Per Game",
-      "value": "52.0"
+      "value": "81.6"
      },
      {
       "name": "avgOffensiveRebounds",
       "label": "Offensive Rebounds Per Game",
-      "value": "6.0"
+      "value": "12.6"
      },
      {
       "name": "avgAssists",
       "label": "Assists Per Game",
-      "value": "11.0"
+      "value": "13.9"
      },
      {
       "name": "avgTurnovers",
@@ -1409,97 +1414,97 @@
      {
       "name": "twoPointFieldGoalPct",
       "label": "2-Point Field Goal Percentage",
-      "value": "29.4"
+      "value": "54.8"
      },
      {
       "name": "scoringEfficiency",
       "label": "Scoring Efficiency",
-      "value": "0.852"
+      "value": "1.316"
      },
      {
       "name": "shootingEfficiency",
       "label": "Shooting Efficiency",
-      "value": "0.38"
+      "value": "0.53"
      },
      {
       "name": "fieldGoalPct",
       "label": "Field Goal Percentage",
-      "value": "27.9"
+      "value": "46.7"
      },
      {
       "name": "twoPointFieldGoalsMade",
       "label": "2-Point Field Goals Made",
-      "value": "5.0"
+      "value": "290.0"
      },
      {
       "name": "twoPointFieldGoalsAttempted",
       "label": "2-Point Field Goals Attempted",
-      "value": "17.0"
+      "value": "529.0"
      },
      {
       "name": "points",
       "label": "Points",
-      "value": "52"
+      "value": "1142"
      },
      {
       "name": "offensiveRebounds",
       "label": "Offensive Rebounds",
-      "value": "6"
+      "value": "177"
      },
      {
       "name": "assists",
       "label": "Assists",
-      "value": "11"
+      "value": "194"
      },
      {
       "name": "turnovers",
       "label": "Turnovers",
-      "value": "14"
+      "value": "196"
      },
      {
       "name": "fieldGoalsMade",
       "label": "Field Goals Made",
-      "value": "17"
+      "value": "405"
      },
      {
       "name": "fieldGoalsAttempted",
       "label": "Field Goals Attempted",
-      "value": "61"
+      "value": "868"
      },
      {
       "name": "freeThrowsMade",
       "label": "Free Throws Made",
-      "value": "6"
+      "value": "217"
      },
      {
       "name": "freeThrowsAttempted",
       "label": "Free Throws Attempted",
-      "value": "7"
+      "value": "293"
      },
      {
       "name": "threePointFieldGoalsMade",
       "label": "3-Point Field Goals Made",
-      "value": "12"
+      "value": "115"
      },
      {
       "name": "threePointFieldGoalsAttempted",
       "label": "3-Point Field Goals Attempted",
-      "value": "44"
+      "value": "339"
      },
      {
       "name": "threePointFieldGoalPct",
       "label": "3-Point Field Goal Percentage",
-      "value": "27.3"
+      "value": "33.9"
      },
      {
       "name": "avgTwoPointFieldGoalsMade",
       "label": "2-Point Field Goals Made per Game",
-      "value": "5.0"
+      "value": "20.7"
      },
      {
       "name": "avgTwoPointFieldGoalsAttempted",
       "label": "2-Point Field Goals Attempted per Game",
-      "value": "17.0"
+      "value": "37.8"
      }
     ]
    },
@@ -1509,32 +1514,32 @@
      {
       "name": "avgDefensiveRebounds",
       "label": "Defensive Rebounds Per Game",
-      "value": "27.0"
+      "value": "29.0"
      },
      {
       "name": "avgBlocks",
       "label": "Blocks Per Game",
-      "value": "4.0"
+      "value": "3.6"
      },
      {
       "name": "avgSteals",
       "label": "Steals Per Game",
-      "value": "5.0"
+      "value": "7.7"
      },
      {
       "name": "defensiveRebounds",
       "label": "Defensive Rebounds",
-      "value": "27"
+      "value": "406"
      },
      {
       "name": "steals",
       "label": "Steals",
-      "value": "5"
+      "value": "108"
      },
      {
       "name": "blocks",
       "label": "Blocks",
-      "value": "4"
+      "value": "51"
      }
     ]
    }
