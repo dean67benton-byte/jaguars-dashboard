@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-30T06:17:22.321Z",
+ "updatedAt": "2026-12-30T21:19:54.385Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1160,6 +1160,20 @@
  ],
  "news": [
   {
+   "title": "Jaguars Return to Sun Belt Play at Marshall on New Year’s Eve",
+   "url": "https://usajaguars.com/news/2026/12/30/mens-basketball-jaguars-return-to-sun-belt-play-at-marshall-on-new-years-eve.aspx",
+   "date": "2026-12-30T18:36:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/30/IMG_1675.jpg"
+  },
+  {
+   "title": "Marshall hosts Williams and South Alabama",
+   "url": "http://www.espn.com/ncb/preview?gameId=401911962",
+   "date": "2026-12-30T09:42:41Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911962.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "Roman Records Historic Triple-Double as Jaguars Roll Past Mobile, 100-51",
    "url": "https://usajaguars.com/news/2026/12/28/mens-basketball-roman-records-historic-triple-double-as-jaguars-roll-past-mobile-100-51.aspx",
    "date": "2026-12-29T04:25:00.000Z",
@@ -1258,13 +1272,6 @@
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/7cebe66b-1f76-41dd-a534-1edfe3f40151/7cebe66b-1f76-41dd-a534-1edfe3f40151.jpg"
   },
   {
-   "title": "Arkansas State hosts Langsy and South Alabama",
-   "url": "http://www.espn.com/ncb/preview?gameId=401911948",
-   "date": "2026-12-16T20:14:43Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911948.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
    "title": "Men's Basketball Opens Sun Belt Play at Arkansas State Wednesday",
    "url": "https://usajaguars.com/news/2026/12/14/mens-basketball-opens-sun-belt-play-at-arkansas-state-wednesday.aspx",
    "date": "2026-12-14T20:58:00.000Z",
@@ -1291,13 +1298,6 @@
    "date": "2026-11-29T02:58:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/DSC06388__1_.jpg"
-  },
-  {
-   "title": "South Alabama Falls to Fresno State in Second Line Showcase Opener",
-   "url": "https://usajaguars.com/news/2026/11/27/mens-basketball-south-alabama-falls-to-fresno-state-in-second-line-showcase-opener.aspx",
-   "date": "2026-11-28T01:53:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/27/ANW_26.jpg"
   }
  ],
  "nextOpponent": {
