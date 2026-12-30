@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-29T01:51:30.885Z",
+ "updatedAt": "2026-12-30T06:17:22.321Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1129,7 +1129,7 @@
      "teamId": "2433",
      "team": "UL Monroe",
      "conf": "1-1",
-     "overall": "3-11"
+     "overall": "3-12"
     },
     {
      "teamId": "6",
@@ -1159,6 +1159,34 @@
   }
  ],
  "news": [
+  {
+   "title": "Roman Records Historic Triple-Double as Jaguars Roll Past Mobile, 100-51",
+   "url": "https://usajaguars.com/news/2026/12/28/mens-basketball-roman-records-historic-triple-double-as-jaguars-roll-past-mobile-100-51.aspx",
+   "date": "2026-12-29T04:25:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/28/SD_Mobile_122826_0113.jpg"
+  },
+  {
+   "title": "South Alabama secures 100-51 win over Mobile",
+   "url": "http://www.espn.com/ncb/recap?gameId=401930569",
+   "date": "2026-12-29T04:23:32Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401930569.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
+   "title": "Diego Roman’s triple-double lifts South Alabama to rout of Mobile",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-basketball-routs-mobile-behind-diego-romans-triple-double.html",
+   "date": "2026-12-29T02:50:10.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/PF4C2M62WZH4HBPWBFGGUOBFHQ.jpg?auth=7406f34f4d1ec46f2f7b12d4ba4c87c25a89abb955abd17a0850df10cf5a3a26&smart=true&height=1200"
+  },
+  {
+   "title": "Mobile Rams vs. South Alabama Jaguars: Game Highlights",
+   "url": "https://www.espn.com/video/clip/_/id/50905706/game-highlights",
+   "date": "2026-12-29T02:08:38Z",
+   "source": "ESPN",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1229/7376e0d3-a962-4f53-86c1-33580ea10711/7376e0d3-a962-4f53-86c1-33580ea10711.jpg"
+  },
   {
    "title": "Jags Host Mobile in Non-Conference Finale",
    "url": "https://usajaguars.com/news/2026/12/27/mens-basketball-jags-host-mobile-in-non-conference-finale.aspx",
@@ -1251,20 +1279,6 @@
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/5/DSC06450__1_.jpg"
   },
   {
-   "title": "Jalen Langsy's 29 points spur South Alabama to 75-65 victory over UTSA",
-   "url": "http://www.espn.com/ncb/recap?gameId=401929621",
-   "date": "2026-12-05T23:46:32Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401929621.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "title": "UTSA Roadrunners vs. South Alabama Jaguars: Game Highlights",
-   "url": "https://www.espn.com/video/clip/_/id/50695989/game-highlights",
-   "date": "2026-12-05T22:12:13Z",
-   "source": "ESPN",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/8c18683e-aa12-4867-b2b6-54fdb4d90949/8c18683e-aa12-4867-b2b6-54fdb4d90949.jpg"
-  },
-  {
    "title": "South Alabama Hosts UTSA Saturday at the Mitchell Center",
    "url": "https://usajaguars.com/news/2026/12/4/mens-basketball-south-alabama-hosts-utsa-saturday-at-the-mitchell-center.aspx",
    "date": "2026-12-04T16:29:00.000Z",
@@ -1284,13 +1298,6 @@
    "date": "2026-11-28T01:53:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/27/ANW_26.jpg"
-  },
-  {
-   "title": "Men’s Basketball Heads to New Orleans for Second Line Showcase",
-   "url": "https://usajaguars.com/news/2026/11/26/mens-basketball-mens-basketball-heads-to-new-orleans-for-second-line-showcase.aspx",
-   "date": "2026-11-26T14:10:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/26/FAMUA_105.jpg"
   }
  ],
  "nextOpponent": {
