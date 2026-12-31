@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-31T10:48:43.637Z",
+ "updatedAt": "2026-12-31T18:42:18.558Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1159,6 +1159,13 @@
   }
  ],
  "news": [
+  {
+   "title": "South Alabama, Troy men’s basketball head back into Sun Belt play",
+   "url": "https://www.al.com/sports/2026/12/south-alabama-troy-mens-basketball-head-back-into-sun-belt-play.html",
+   "date": "2026-12-31T11:00:00.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/3KJOINID55BFDDCSAOQB55XGTM.jpg?auth=23a41d1dc975239b309ec9718d1131104467d676b70f82f3eb5a5f5fd2155472&smart=true&height=1200"
+  },
   {
    "title": "Williams leads South Alabama against Marshall after 20-point performance",
    "url": "http://www.espn.com/ncb/preview?gameId=401911962",
