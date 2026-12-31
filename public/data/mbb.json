@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2026-12-31T02:39:16.573Z",
+ "updatedAt": "2026-12-31T10:48:43.637Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -831,12 +831,12 @@
     {
      "name": "avgRebounds",
      "label": "Rebounds Per Game",
-     "value": "34.4"
+     "value": "35.6"
     },
     {
      "name": "assistTurnoverRatio",
      "label": "Assist To Turnover Ratio",
-     "value": "1.4"
+     "value": "1.5"
     },
     {
      "name": "avgFouls",
@@ -846,7 +846,7 @@
     {
      "name": "gamesPlayed",
      "label": "Games Played",
-     "value": "14"
+     "value": "15"
     },
     {
      "name": "gamesStarted",
@@ -856,22 +856,22 @@
     {
      "name": "minutes",
      "label": "Minutes",
-     "value": "2850"
+     "value": "3050"
     },
     {
      "name": "avgMinutes",
      "label": "Minutes Per Game",
-     "value": "203.6"
+     "value": "203.3"
     },
     {
      "name": "totalRebounds",
      "label": "Rebounds",
-     "value": "482"
+     "value": "534"
     },
     {
      "name": "rebounds",
      "label": "Rebounds",
-     "value": "482"
+     "value": "534"
     }
    ]
   },
@@ -881,67 +881,67 @@
     {
      "name": "freeThrowPct",
      "label": "Free Throw Percentage",
-     "value": "68.3"
+     "value": "68.5"
     },
     {
      "name": "avgFieldGoalsMade",
      "label": "Average Field Goals Made",
-     "value": "28.0"
+     "value": "28.8"
     },
     {
      "name": "avgFieldGoalsAttempted",
      "label": "Average Field Goals Attempted",
-     "value": "58.9"
+     "value": "60.1"
     },
     {
      "name": "avgThreePointFieldGoalsMade",
      "label": "Average 3-Point Field Goals Made",
-     "value": "6.4"
+     "value": "6.3"
     },
     {
      "name": "avgThreePointFieldGoalsAttempted",
      "label": "Average 3-Point Field Goals Attempted",
-     "value": "20.4"
+     "value": "20.3"
     },
     {
      "name": "avgFreeThrowsMade",
      "label": "Average Free Throws Made",
-     "value": "11.2"
+     "value": "11.5"
     },
     {
      "name": "avgFreeThrowsAttempted",
      "label": "Average Free Throws Attempted",
-     "value": "16.4"
+     "value": "16.7"
     },
     {
      "name": "avgPoints",
      "label": "Points Per Game",
-     "value": "73.6"
+     "value": "75.3"
     },
     {
      "name": "avgOffensiveRebounds",
      "label": "Offensive Rebounds Per Game",
-     "value": "10.4"
+     "value": "10.7"
     },
     {
      "name": "avgAssists",
      "label": "Assists Per Game",
-     "value": "14.2"
+     "value": "15.0"
     },
     {
      "name": "avgTurnovers",
      "label": "Turnovers Per Game",
-     "value": "10.3"
+     "value": "10.1"
     },
     {
      "name": "twoPointFieldGoalPct",
      "label": "2-Point Field Goal Percentage",
-     "value": "56.3"
+     "value": "56.7"
     },
     {
      "name": "scoringEfficiency",
      "label": "Scoring Efficiency",
-     "value": "1.250"
+     "value": "1.254"
     },
     {
      "name": "shootingEfficiency",
@@ -951,82 +951,82 @@
     {
      "name": "fieldGoalPct",
      "label": "Field Goal Percentage",
-     "value": "47.6"
+     "value": "47.9"
     },
     {
      "name": "twoPointFieldGoalsMade",
      "label": "2-Point Field Goals Made",
-     "value": "303.0"
+     "value": "338.0"
     },
     {
      "name": "twoPointFieldGoalsAttempted",
      "label": "2-Point Field Goals Attempted",
-     "value": "538.0"
+     "value": "596.0"
     },
     {
      "name": "points",
      "label": "Points",
-     "value": "1030"
+     "value": "1130"
     },
     {
      "name": "offensiveRebounds",
      "label": "Offensive Rebounds",
-     "value": "146"
+     "value": "161"
     },
     {
      "name": "assists",
      "label": "Assists",
-     "value": "199"
+     "value": "225"
     },
     {
      "name": "turnovers",
      "label": "Turnovers",
-     "value": "144"
+     "value": "151"
     },
     {
      "name": "fieldGoalsMade",
      "label": "Field Goals Made",
-     "value": "392"
+     "value": "432"
     },
     {
      "name": "fieldGoalsAttempted",
      "label": "Field Goals Attempted",
-     "value": "824"
+     "value": "901"
     },
     {
      "name": "freeThrowsMade",
      "label": "Free Throws Made",
-     "value": "157"
+     "value": "172"
     },
     {
      "name": "freeThrowsAttempted",
      "label": "Free Throws Attempted",
-     "value": "230"
+     "value": "251"
     },
     {
      "name": "threePointFieldGoalsMade",
      "label": "3-Point Field Goals Made",
-     "value": "89"
+     "value": "94"
     },
     {
      "name": "threePointFieldGoalsAttempted",
      "label": "3-Point Field Goals Attempted",
-     "value": "286"
+     "value": "305"
     },
     {
      "name": "threePointFieldGoalPct",
      "label": "3-Point Field Goal Percentage",
-     "value": "31.1"
+     "value": "30.8"
     },
     {
      "name": "avgTwoPointFieldGoalsMade",
      "label": "2-Point Field Goals Made per Game",
-     "value": "21.6"
+     "value": "22.5"
     },
     {
      "name": "avgTwoPointFieldGoalsAttempted",
      "label": "2-Point Field Goals Attempted per Game",
-     "value": "38.4"
+     "value": "39.7"
     }
    ]
   },
@@ -1036,7 +1036,7 @@
     {
      "name": "avgDefensiveRebounds",
      "label": "Defensive Rebounds Per Game",
-     "value": "24.0"
+     "value": "24.9"
     },
     {
      "name": "avgBlocks",
@@ -1046,22 +1046,22 @@
     {
      "name": "avgSteals",
      "label": "Steals Per Game",
-     "value": "7.5"
+     "value": "7.9"
     },
     {
      "name": "defensiveRebounds",
      "label": "Defensive Rebounds",
-     "value": "336"
+     "value": "373"
     },
     {
      "name": "steals",
      "label": "Steals",
-     "value": "105"
+     "value": "119"
     },
     {
      "name": "blocks",
      "label": "Blocks",
-     "value": "14"
+     "value": "15"
     }
    ]
   }
@@ -1160,18 +1160,18 @@
  ],
  "news": [
   {
+   "title": "Williams leads South Alabama against Marshall after 20-point performance",
+   "url": "http://www.espn.com/ncb/preview?gameId=401911962",
+   "date": "2026-12-31T09:44:33Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911962.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "Jaguars Return to Sun Belt Play at Marshall on New Year’s Eve",
    "url": "https://usajaguars.com/news/2026/12/30/mens-basketball-jaguars-return-to-sun-belt-play-at-marshall-on-new-years-eve.aspx",
    "date": "2026-12-30T18:36:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/30/IMG_1675.jpg"
-  },
-  {
-   "title": "Marshall hosts Williams and South Alabama",
-   "url": "http://www.espn.com/ncb/preview?gameId=401911962",
-   "date": "2026-12-30T09:42:41Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911962.png?templateId=espn.applewatch.awayhome.1"
   },
   {
    "title": "Roman Records Historic Triple-Double as Jaguars Roll Past Mobile, 100-51",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:26:03.618Z",
+ "updatedAt": "2026-12-31T10:48:51.940Z",
  "players": [
   {
    "id": "3125280",
@@ -16,24 +16,24 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
    },
    "statsSeason": "2026 Regular Season",
-   "games": 14,
+   "games": 15,
    "lastGame": {
-    "date": "2026-12-18T01:15:00.000+00:00",
-    "opp": "LAC",
+    "date": "2026-12-27T21:25:00.000+00:00",
+    "opp": "KC",
     "at": "@",
-    "result": "W",
-    "score": "31-21",
-    "week": 15
+    "result": "L",
+    "score": "20-9",
+    "week": 16
    },
    "stats": {
     "season": [
      {
       "label": "PUNTS",
-      "value": "42"
+      "value": "45"
      },
      {
       "label": "AVG",
-      "value": "48.1"
+      "value": "48.2"
      },
      {
       "label": "LNG",
@@ -41,7 +41,7 @@
      },
      {
       "label": "YDS",
-      "value": "2,022"
+      "value": "2,168"
      },
      {
       "label": "TB",
@@ -51,7 +51,7 @@
     "career": [
      {
       "label": "PUNTS",
-      "value": "272"
+      "value": "275"
      },
      {
       "label": "AVG",
@@ -63,7 +63,7 @@
      },
      {
       "label": "YDS",
-      "value": "12,695"
+      "value": "12,841"
      }
     ]
    },
@@ -96,28 +96,28 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
    },
    "statsSeason": "2026 Regular Season",
-   "games": 14,
+   "games": 15,
    "lastGame": {
-    "date": "2026-12-20T18:00:00.000+00:00",
-    "opp": "ATL",
-    "at": "vs",
-    "result": "L",
-    "score": "22-21",
-    "week": 15
+    "date": "2026-12-27T01:00:00.000+00:00",
+    "opp": "MIN",
+    "at": "@",
+    "result": "W",
+    "score": "17-10",
+    "week": 16
    },
    "stats": {
     "season": [
      {
       "label": "TOT",
-      "value": "108"
+      "value": "116"
      },
      {
       "label": "SOLO",
-      "value": "61"
+      "value": "67"
      },
      {
       "label": "AST",
-      "value": "47"
+      "value": "49"
      },
      {
       "label": "FR",
@@ -131,15 +131,15 @@
     "career": [
      {
       "label": "TOT",
-      "value": "327"
+      "value": "335"
      },
      {
       "label": "SOLO",
-      "value": "196"
+      "value": "202"
      },
      {
       "label": "AST",
-      "value": "131"
+      "value": "133"
      },
      {
       "label": "SACK",
@@ -185,14 +185,14 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png"
    },
    "statsSeason": "2026 Regular Season",
-   "games": 10,
+   "games": 11,
    "lastGame": {
-    "date": "2026-12-20T18:00:00.000+00:00",
-    "opp": "GB",
-    "at": "@",
+    "date": "2026-12-27T18:00:00.000+00:00",
+    "opp": "LAC",
+    "at": "vs",
     "result": "L",
-    "score": "28-7",
-    "week": 15
+    "score": "22-20",
+    "week": 16
    },
    "stats": {
     "season": [
