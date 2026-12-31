@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2026-12-30T06:17:22.321Z",
+ "updatedAt": "2026-12-31T02:39:16.573Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2315,25 +2315,25 @@
  ],
  "news": [
   {
+   "title": "Who are the top players from every bowl game?",
+   "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "date": "2026-12-31T00:14:10Z",
+   "source": "ESPN",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765762_608x342_16-9.jpg"
+  },
+  {
+   "title": "2026 CFP, bowl game picks: We predicted the score of every game",
+   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "date": "2026-12-30T23:51:55Z",
+   "source": "ESPN",
+   "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
+  },
+  {
    "title": "South Alabama football set to fill 2 coaching staff openings",
    "url": "https://www.al.com/sports/2026/12/south-alabama-football-set-to-fill-2-coaching-staff-openings.html",
    "date": "2026-12-30T02:05:21.000Z",
    "source": "AL.com",
    "image": "https://www.al.com/resizer/v2/GAJZLMMPHZH4BNDK2DEEITBU4I.jpg?auth=546673d6e088671b68be12bb69724520a355ad86da4478fc635ca960c2a51048&smart=true&height=1200"
-  },
-  {
-   "title": "Who are the top players from every bowl game?",
-   "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-   "date": "2026-12-30T00:21:07Z",
-   "source": "ESPN",
-   "image": "https://a.espncdn.com/photo/2026/1229/r1765135_1296x729_16-9.jpg"
-  },
-  {
-   "title": "2026 CFP, bowl game picks: We predicted the score of every game",
-   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "date": "2026-12-29T22:51:07Z",
-   "source": "ESPN",
-   "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
   },
   {
    "title": "Updating list of South Alabama football players headed to transfer portal",
