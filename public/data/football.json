@@ -1,6 +1,6 @@
 {
  "sport": "football",
- "updatedAt": "2027-01-01T16:44:30.500Z",
+ "updatedAt": "2027-01-01T22:43:29.157Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -2314,6 +2314,13 @@
   }
  ],
  "news": [
+  {
+   "title": "South Alabama assistant takes job at Georgia Southern",
+   "url": "https://www.al.com/sports/2027/01/south-alabama-assistant-takes-job-at-georgia-southern.html",
+   "date": "2027-01-01T18:22:51.000Z",
+   "source": "AL.com",
+   "image": "https://www.al.com/resizer/v2/X6WBMEDKDZE65BPNWXQR75WJMA.jpg?auth=f70ea31563bb79a0608977e2ce700c338cfc649b8696ddba626286d625a344a9&smart=true&height=1200"
+  },
   {
    "title": "Who are the top players from every bowl game?",
    "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
