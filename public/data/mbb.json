@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2027-01-01T00:30:24.330Z",
+ "updatedAt": "2027-01-01T08:14:06.837Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1164,6 +1164,13 @@
  ],
  "news": [
   {
+   "title": "Jags Close Out 2026 with Gritty Road Win at Marshall",
+   "url": "https://usajaguars.com/news/2026/12/31/mens-basketball-jags-close-out-2026-with-gritty-road-win-at-marshall.aspx",
+   "date": "2027-01-01T01:01:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/DSC08553.jpg"
+  },
+  {
    "title": "South Alabama defeats Marshall 73-70",
    "url": "http://www.espn.com/ncb/recap?gameId=401911962",
    "date": "2026-12-31T23:33:32Z",
@@ -1210,7 +1217,7 @@
    "url": "https://usajaguars.com/news/2026/12/28/mens-basketball-roman-records-historic-triple-double-as-jaguars-roll-past-mobile-100-51.aspx",
    "date": "2026-12-29T04:25:00.000Z",
    "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/28/SD_Mobile_122826_0113.jpg"
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/31/SD_Mobile_122826_0116.jpg"
   },
   {
    "title": "South Alabama secures 100-51 win over Mobile",
@@ -1302,13 +1309,6 @@
    "date": "2026-12-04T16:29:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/4/FAMUA_053.jpg"
-  },
-  {
-   "title": "Langsy Drops 33 to Lift Jags Past South Dakota State",
-   "url": "https://usajaguars.com/news/2026/11/28/mens-basketball-langsy-drops-33-to-lift-jags-past-south-dakota-state.aspx",
-   "date": "2026-11-29T02:58:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/11/28/DSC06388__1_.jpg"
   }
  ],
  "nextOpponent": {
