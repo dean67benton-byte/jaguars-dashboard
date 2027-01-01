@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2027-01-01T08:14:06.837Z",
+ "updatedAt": "2027-01-01T16:44:30.500Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -1164,6 +1164,13 @@
  ],
  "news": [
   {
+   "title": "Appalachian State hosts Williams and South Alabama",
+   "url": "http://www.espn.com/ncb/preview?gameId=401911964",
+   "date": "2027-01-01T09:47:47Z",
+   "source": "ESPN",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911964.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "title": "Jags Close Out 2026 with Gritty Road Win at Marshall",
    "url": "https://usajaguars.com/news/2026/12/31/mens-basketball-jags-close-out-2026-with-gritty-road-win-at-marshall.aspx",
    "date": "2027-01-01T01:01:00.000Z",
@@ -1267,13 +1274,6 @@
    "date": "2026-12-20T00:29:41Z",
    "source": "ESPN",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/6e6c07c7-4dd3-43cd-9303-e729802c766e/6e6c07c7-4dd3-43cd-9303-e729802c766e.jpg"
-  },
-  {
-   "title": "Old Dominion visits South Alabama on 4-game road skid",
-   "url": "http://www.espn.com/ncb/preview?gameId=401911956",
-   "date": "2026-12-19T09:46:33Z",
-   "source": "ESPN",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911956.png?templateId=espn.applewatch.awayhome.1"
   },
   {
    "title": "Jaguars Welcome Old Dominion for Sun Belt Home Opener",
