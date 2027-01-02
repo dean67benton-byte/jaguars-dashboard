@@ -1,6 +1,6 @@
 {
  "sport": "mbb",
- "updatedAt": "2027-01-01T22:43:29.157Z",
+ "updatedAt": "2027-01-02T03:27:12.539Z",
  "source": "espn",
  "team": {
   "id": "6",
@@ -587,6 +587,7 @@
    "conference": true,
    "venue": "Mitchell Center",
    "city": "Mobile, AL",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "2/3 - 8:00 PM EST"
   },
@@ -606,6 +607,7 @@
    "conference": true,
    "venue": "GSU Convocation Center",
    "city": "Atlanta, GA",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "2/13 - 1:00 PM EST"
   },
@@ -625,6 +627,7 @@
    "conference": true,
    "venue": "Mitchell Center",
    "city": "Mobile, AL",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "2/18 - 8:00 PM EST"
   },
@@ -644,6 +647,7 @@
    "conference": true,
    "venue": "Mitchell Center",
    "city": "Mobile, AL",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "2/20 - 4:00 PM EST"
   },
@@ -663,6 +667,7 @@
    "conference": true,
    "venue": "Mitchell Center",
    "city": "Mobile, AL",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "2/24 - 8:00 PM EST"
   },
@@ -682,6 +687,7 @@
    "conference": true,
    "venue": "Reed Green Coliseum",
    "city": "Hattiesburg, MS",
+   "tv": "ESPN+",
    "status": "pre",
    "statusDetail": "2/26 - 9:00 PM EST"
   }
@@ -1164,6 +1170,13 @@
  ],
  "news": [
   {
+   "title": "South Alabama Opens 2027 with Road Matchup at App State",
+   "url": "https://usajaguars.com/news/2027/1/1/mens-basketball-south-alabama-opens-2027-with-road-matchup-at-app-state.aspx",
+   "date": "2027-01-02T01:30:00.000Z",
+   "source": "usajaguars.com",
+   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2027/1/1/DSC08447-2.jpg"
+  },
+  {
    "title": "Appalachian State hosts Williams and South Alabama",
    "url": "http://www.espn.com/ncb/preview?gameId=401911964",
    "date": "2027-01-01T09:47:47Z",
@@ -1302,13 +1315,6 @@
    "date": "2026-12-06T00:22:00.000Z",
    "source": "usajaguars.com",
    "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/5/DSC06450__1_.jpg"
-  },
-  {
-   "title": "South Alabama Hosts UTSA Saturday at the Mitchell Center",
-   "url": "https://usajaguars.com/news/2026/12/4/mens-basketball-south-alabama-hosts-utsa-saturday-at-the-mitchell-center.aspx",
-   "date": "2026-12-04T16:29:00.000Z",
-   "source": "usajaguars.com",
-   "image": "https://usajaguars.com/common/controls/image_handler.aspx?thumb_prefix=rp_system&image_path=/images/2026/12/4/FAMUA_053.jpg"
   }
  ],
  "nextOpponent": {
